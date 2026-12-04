@@ -133,6 +133,11 @@ function statusPill(subscribed) {
     : '<span class="badge-pill gray">🎁 Бесплатно</span>';
 }
 
+function skeleton(rows = 3, variant = "card") {
+  const cls = variant === "line" ? "skeleton line" : variant === "tall" ? "skeleton tall" : "skeleton";
+  return Array.from({ length: rows }, () => `<div class="${cls}"></div>`).join("");
+}
+
 // ---------- ЭКРАН: загрузка ----------
 
 views.boot = {
@@ -221,7 +226,12 @@ views.home = {
       return;
     }
 
+    const hour = new Date().getHours();
+    const greet = hour < 5 ? "Доброй ночи" : hour < 12 ? "Доброе утро" : hour < 18 ? "Добрый день" : "Добрый вечер";
+    const name = i.user && i.user.first_name ? esc(i.user.first_name) : "";
     content.innerHTML = `
+      <div class="greet">${greet}${name ? ", " + name : ""}! 👋</div>
+      <p class="sub-head">Продолжим подготовку?</p>
       <div class="card">
         <div class="row-between">
           <div>
@@ -247,7 +257,7 @@ views.home = {
 views.lessons = {
   async render() {
     setHeader("Уроки", "home");
-    content.innerHTML = '<div class="loader">Загрузка…</div>';
+    content.innerHTML = skeleton(1, "line") + skeleton(4);
     try {
       const d = await api("/api/lessons");
       const items = d.lessons.map((l, idx) => `
@@ -432,7 +442,7 @@ async function sendAI() {
 views.progress = {
   async render() {
     setHeader("Прогресс", "home");
-    content.innerHTML = '<div class="loader">Загрузка…</div>';
+    content.innerHTML = skeleton(1, "line") + skeleton(2, "tall");
     try {
       const d = await api("/api/progress");
       content.innerHTML = `
