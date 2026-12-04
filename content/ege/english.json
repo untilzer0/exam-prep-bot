@@ -1,0 +1,289 @@
+{
+  "exam_id": "ege",
+  "subject_id": "english",
+  "subject_name": "Английский язык",
+  "topics": [
+    {
+      "id": "grammar",
+      "name": "Грамматика",
+      "lessons": [
+        {
+          "id": "eng-gr-l1",
+          "title": "Времена английского глагола",
+          "difficulty": 4,
+          "content": "<b>Present Simple</b> — регулярные действия и факты: <code>He works every day.</code> Маркеры: usually, always, often.\n\n<b>Present Continuous</b> — действие в момент речи: <code>She is reading now.</code> Маркеры: now, at the moment.\n\n<b>Present Perfect</b> — результат, связь с настоящим: <code>I have finished my work.</code> Маркеры: just, already, yet, ever.\n\n<b>Past Simple</b> — завершённое действие в прошлом: <code>He visited London last year.</code> Маркеры: yesterday, ago, last week.\n\n<b>Past Continuous</b> — длительное действие в прошлом: <code>I was sleeping when he called.</code>\n\n<b>Future Simple</b> — <code>will + V</code>: прогнозы и решения в момент речи: <code>I will help you.</code>\n\n<b>Пассивный залог</b>: <code>be + V3</code>. <code>The letter was written yesterday.</code>\n\n<b>Условные предложения</b>: Type 1 (реальное условие): <code>If it rains, I will stay home.</code> Type 2 (нереальное в настоящем): <code>If I were you, I would study.</code> Type 3 (нереальное в прошлом): <code>If I had known, I would have come.</code>\n\n<i>Неправильные глаголы</i>: go – went – gone, see – saw – seen, write – wrote – written."
+        }
+      ],
+      "questions": [
+        {
+          "id": "eng-gr-q1",
+          "difficulty": 2,
+          "text": "Выберите правильную форму: She ___ to school every day.",
+          "options": ["go", "goes", "going", "gone"],
+          "correct_index": 1,
+          "explanation": "Present Simple, 3-е лицо единственного числа — goes."
+        },
+        {
+          "id": "eng-gr-q2",
+          "difficulty": 3,
+          "text": "Выберите правильную форму: Look! The children ___ in the garden.",
+          "options": ["play", "plays", "are playing", "played"],
+          "correct_index": 2,
+          "explanation": "Действие в момент речи — Present Continuous."
+        },
+        {
+          "id": "eng-gr-q3",
+          "difficulty": 3,
+          "text": "Выберите правильную форму: I ___ my homework yet.",
+          "options": ["didn't finish", "haven't finished", "don't finish", "not finished"],
+          "correct_index": 1,
+          "explanation": "С маркером yet используется Present Perfect."
+        },
+        {
+          "id": "eng-gr-q4",
+          "difficulty": 4,
+          "text": "Выберите правильную форму: He ___ to London last summer.",
+          "options": ["went", "has gone", "goes", "was going"],
+          "correct_index": 0,
+          "explanation": "last summer — маркер Past Simple."
+        },
+        {
+          "id": "eng-gr-q5",
+          "difficulty": 4,
+          "text": "Выберите правильную форму: The book ___ in 1990.",
+          "options": ["wrote", "was written", "is written", "has written"],
+          "correct_index": 1,
+          "explanation": "Пассивный залог в прошедшем времени — was written."
+        },
+        {
+          "id": "eng-gr-q6",
+          "difficulty": 5,
+          "text": "Выберите правильную форму: If I ___ you, I would apologize.",
+          "options": ["am", "was", "were", "be"],
+          "correct_index": 2,
+          "explanation": "В условных предложениях Type 2 используется were для всех лиц."
+        },
+        {
+          "id": "eng-gr-q7",
+          "difficulty": 3,
+          "text": "Выберите правильную форму: I ___ TV when the phone rang.",
+          "options": ["watched", "was watching", "have watched", "watch"],
+          "correct_index": 1,
+          "explanation": "Длительное действие в прошлом — Past Continuous."
+        },
+        {
+          "id": "eng-gr-q8",
+          "difficulty": 4,
+          "text": "Выберите правильную форму: She has just ___ the news.",
+          "options": ["hear", "heard", "hearing", "hears"],
+          "correct_index": 1,
+          "explanation": "Present Perfect: have + V3 (heard)."
+        },
+        {
+          "id": "eng-gr-q9",
+          "difficulty": 2,
+          "text": "Выберите правильную форму: They ___ football every weekend.",
+          "options": ["play", "plays", "played", "playing"],
+          "correct_index": 0,
+          "explanation": "Present Simple, множественное число — play."
+        },
+        {
+          "id": "eng-gr-q10",
+          "difficulty": 5,
+          "text": "Выберите правильную форму: If I had studied harder, I ___ the exam.",
+          "options": ["would pass", "would have passed", "will pass", "passed"],
+          "correct_index": 1,
+          "explanation": "Условное предложение Type 3: would have + V3."
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "name": "Лексика и словообразование",
+      "lessons": [
+        {
+          "id": "eng-vc-l1",
+          "title": "Словообразование",
+          "difficulty": 4,
+          "content": "<b>Словообразование</b> — образование новых слов с помощью приставок и суффиксов.\n\n<b>Суффиксы существительных</b>: <code>-tion</code> (educate → education), <code>-ment</code> (develop → development), <code>-ness</code> (happy → happiness), <code>-ity</code> (able → ability), <code>-er/-or</code> (work → worker).\n\n<b>Суффиксы прилагательных</b>: <code>-ful</code> (beauty → beautiful), <code>-less</code> (care → careless), <code>-ous</code> (danger → dangerous), <code>-ive</code> (create → creative), <code>-able</code> (enjoy → enjoyable).\n\n<b>Суффиксы наречий</b>: <code>-ly</code> (quick → quickly).\n\n<b>Приставки с отрицательным значением</b>: <code>un-</code> (happy → unhappy), <code>in-</code> (correct → incorrect), <code>im-</code> (possible → impossible), <code>dis-</code> (agree → disagree), <code>ir-</code> (regular → irregular).\n\n<b>Синонимы</b> — слова, близкие по значению: big — large, happy — glad.\n\n<b>Антонимы</b> — слова с противоположным значением: hot — cold, easy — difficult.\n\n<b>Фразовые глаголы</b>: give up (бросать), look after (заботиться), turn on/off (включать/выключать).\n\n<i>Конверсия</i> — переход слова в другую часть речи без изменения формы: to work — a work."
+        }
+      ],
+      "questions": [
+        {
+          "id": "eng-vc-q1",
+          "difficulty": 2,
+          "text": "Выберите правильное слово: His ___ helped him find a job.",
+          "options": ["educate", "education", "educational", "educated"],
+          "correct_index": 1,
+          "explanation": "Нужно существительное — education."
+        },
+        {
+          "id": "eng-vc-q2",
+          "difficulty": 3,
+          "text": "Антоним слова «happy» — ...",
+          "options": ["glad", "sad", "joyful", "cheerful"],
+          "correct_index": 1,
+          "explanation": "Sad — антоним happy."
+        },
+        {
+          "id": "eng-vc-q3",
+          "difficulty": 3,
+          "text": "Выберите правильное слово: The view is absolutely ___.",
+          "options": ["beauty", "beautiful", "beautifully", "beautify"],
+          "correct_index": 1,
+          "explanation": "После глагола-связки нужно прилагательное — beautiful."
+        },
+        {
+          "id": "eng-vc-q4",
+          "difficulty": 4,
+          "text": "Приставка, образующая отрицательное значение в слове «regular», — ...",
+          "options": ["un-", "in-", "ir-", "dis-"],
+          "correct_index": 2,
+          "explanation": "irregular — правильная форма с приставкой ir-."
+        },
+        {
+          "id": "eng-vc-q5",
+          "difficulty": 4,
+          "text": "Выберите правильное слово: It is ___ to drive in the fog.",
+          "options": ["danger", "dangerous", "dangerously", "endanger"],
+          "correct_index": 1,
+          "explanation": "Нужно прилагательное — dangerous."
+        },
+        {
+          "id": "eng-vc-q6",
+          "difficulty": 3,
+          "text": "Синоним слова «big» — ...",
+          "options": ["small", "large", "tiny", "little"],
+          "correct_index": 1,
+          "explanation": "Large — синоним big."
+        },
+        {
+          "id": "eng-vc-q7",
+          "difficulty": 4,
+          "text": "Фразовый глагол «look after» означает...",
+          "options": ["смотреть вверх", "заботиться", "искать", "выглядеть"],
+          "correct_index": 1,
+          "explanation": "look after — заботиться о ком-либо."
+        },
+        {
+          "id": "eng-vc-q8",
+          "difficulty": 5,
+          "text": "Выберите правильное слово: She sings ___.",
+          "options": ["beautiful", "beauty", "beautifully", "beautify"],
+          "correct_index": 2,
+          "explanation": "Нужно наречие — beautifully."
+        },
+        {
+          "id": "eng-vc-q9",
+          "difficulty": 4,
+          "text": "Отрицательная форма слова «possible» — ...",
+          "options": ["unpossible", "inpossible", "impossible", "dispossible"],
+          "correct_index": 2,
+          "explanation": "impossible — с приставкой im-."
+        },
+        {
+          "id": "eng-vc-q10",
+          "difficulty": 5,
+          "text": "Выберите правильное слово: His ___ to the problem was creative.",
+          "options": ["solve", "solution", "solved", "solver"],
+          "correct_index": 1,
+          "explanation": "Нужно существительное — solution."
+        }
+      ]
+    },
+    {
+      "id": "reading-writing",
+      "name": "Чтение и письмо (эссе)",
+      "lessons": [
+        {
+          "id": "eng-rw-l1",
+          "title": "Эссе и понимание текста",
+          "difficulty": 5,
+          "content": "<b>Структура эссе</b> (opinion essay):\n\n1. <b>Введение</b> (introduction) — обозначение темы и своей позиции.\n\n2. <b>Основная часть</b> (body) — 2–3 абзаца с аргументами и примерами.\n\n3. <b>Заключение</b> (conclusion) — итог и подтверждение мнения.\n\n<b>Полезные связки</b>: <code>Firstly</code>, <code>Moreover</code>, <code>However</code>, <code>In addition</code>, <code>On the other hand</code>, <code>In conclusion</code>, <code>For example</code>.\n\n<b>Фразы для выражения мнения</b>: <code>In my opinion</code>, <code>I believe</code>, <code>It seems to me</code>, <code>From my point of view</code>.\n\n<b>Стратегии чтения</b>:\n\n- <b>Skimming</b> — беглый просмотр для понимания общей идеи.\n\n- <b>Scanning</b> — поиск конкретной информации.\n\n- <b>Detailed reading</b> — внимательное чтение для полного понимания.\n\n<b>Типы заданий</b>: установление соответствий, выбор заголовков, true/false/not stated, заполнение пропусков.\n\n<i>Ключевые слова</i> в вопросе помогают найти ответ в тексте. Обращайте внимание на синонимы: текст редко повторяет формулировку вопроса дословно."
+        }
+      ],
+      "questions": [
+        {
+          "id": "eng-rw-q1",
+          "difficulty": 2,
+          "text": "Первый абзац эссе называется...",
+          "options": ["Conclusion", "Introduction", "Body", "Summary"],
+          "correct_index": 1,
+          "explanation": "Введение — introduction."
+        },
+        {
+          "id": "eng-rw-q2",
+          "difficulty": 3,
+          "text": "Связка «However» используется для...",
+          "options": ["Добавления информации", "Противопоставления", "Приведения примера", "Вывода"],
+          "correct_index": 1,
+          "explanation": "However — вводное слово для контраста («однако»)."
+        },
+        {
+          "id": "eng-rw-q3",
+          "difficulty": 3,
+          "text": "Беглый просмотр текста для понимания общей идеи — ...",
+          "options": ["Scanning", "Skimming", "Detailed reading", "Proofreading"],
+          "correct_index": 1,
+          "explanation": "Skimming — чтение для общего понимания."
+        },
+        {
+          "id": "eng-rw-q4",
+          "difficulty": 4,
+          "text": "Фраза «In conclusion» используется...",
+          "options": ["В начале эссе", "В заключении", "В основной части", "Только в диалогах"],
+          "correct_index": 1,
+          "explanation": "In conclusion — вводная фраза для заключения."
+        },
+        {
+          "id": "eng-rw-q5",
+          "difficulty": 4,
+          "text": "Поиск конкретной информации в тексте — ...",
+          "options": ["Skimming", "Scanning", "Editing", "Brainstorming"],
+          "correct_index": 1,
+          "explanation": "Scanning — поиск конкретных фактов."
+        },
+        {
+          "id": "eng-rw-q6",
+          "difficulty": 3,
+          "text": "Связка «Moreover» используется для...",
+          "options": ["Добавления информации", "Противопоставления", "Вывода", "Примера"],
+          "correct_index": 0,
+          "explanation": "Moreover — добавляет информацию («более того»)."
+        },
+        {
+          "id": "eng-rw-q7",
+          "difficulty": 5,
+          "text": "Фраза «From my point of view» выражает...",
+          "options": ["Факт", "Мнение", "Вопрос", "Приказ"],
+          "correct_index": 1,
+          "explanation": "From my point of view — выражение личного мнения."
+        },
+        {
+          "id": "eng-rw-q8",
+          "difficulty": 4,
+          "text": "Сколько абзацев обычно в основной части (body) эссе?",
+          "options": ["Один", "Два-три", "Пять", "Ни одного"],
+          "correct_index": 1,
+          "explanation": "В основной части обычно 2–3 абзаца с аргументами."
+        },
+        {
+          "id": "eng-rw-q9",
+          "difficulty": 3,
+          "text": "Связка «For example» используется для...",
+          "options": ["Приведения примера", "Противопоставления", "Вывода", "Начала письма"],
+          "correct_index": 0,
+          "explanation": "For example — вводит пример."
+        },
+        {
+          "id": "eng-rw-q10",
+          "difficulty": 5,
+          "text": "При выполнении заданий на чтение важно искать...",
+          "options": ["Только дословные совпадения", "Синонимы ключевых слов", "Незнакомые слова", "Заглавные буквы"],
+          "correct_index": 1,
+          "explanation": "В тексте используются синонимы, а не точные формулировки вопроса."
+        }
+      ]
+    }
+  ]
+}

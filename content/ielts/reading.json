@@ -1,0 +1,289 @@
+{
+  "exam_id": "ielts",
+  "subject_id": "reading",
+  "subject_name": "Reading",
+  "topics": [
+    {
+      "id": "rdg-skills",
+      "name": "Skimming and scanning",
+      "lessons": [
+        {
+          "id": "rdg-skills-l1",
+          "title": "Стратегии чтения: skimming vs scanning",
+          "difficulty": 1,
+          "content": "<b>Skimming</b> — быстрое чтение для понимания <b>общего смысла</b> текста. Вы пробегаете глазами заголовки, подзаголовки, первые и последние предложения абзацев, чтобы понять, о чём текст.\n\n<b>Scanning</b> — поиск <b>конкретной информации</b>: даты, имени, числа, ключевого слова. Вы знаете, что ищете, и быстро двигаетесь по тексту, пока не найдёте это.\n\n<i>Совет:</i> в IELTS Reading у вас <u>60 минут</u> на 3 текста и 40 вопросов. Сначала skim (поймите общий смысл), затем scan (найдите детали для ответа).\n\n<code>Пример:</code> вопрос «When was the bridge built?» — ищите числа и слово <i>bridge</i>; это scanning."
+        }
+      ],
+      "questions": [
+        {
+          "id": "rdg-skills-q1",
+          "difficulty": 1,
+          "text": "What does 'skimming' mean?",
+          "options": ["Reading for specific information", "Reading quickly for general meaning", "Reading every word carefully", "Reading aloud"],
+          "correct_index": 1,
+          "explanation": "Skimming — быстрое чтение ради общего смысла; поиск конкретной информации — это scanning."
+        },
+        {
+          "id": "rdg-skills-q2",
+          "difficulty": 1,
+          "text": "Which technique would you use to find a specific date in a text?",
+          "options": ["Skimming", "Scanning", "Proofreading", "Summarising"],
+          "correct_index": 1,
+          "explanation": "Поиск конкретной информации (даты) — это scanning."
+        },
+        {
+          "id": "rdg-skills-q3",
+          "difficulty": 2,
+          "text": "How many passages are there in the IELTS Academic Reading test?",
+          "options": ["2", "3", "4", "5"],
+          "correct_index": 1,
+          "explanation": "В академическом IELTS Reading три текста (passages) и 40 вопросов."
+        },
+        {
+          "id": "rdg-skills-q4",
+          "difficulty": 2,
+          "text": "How many questions are there in total in IELTS Reading?",
+          "options": ["20", "30", "40", "50"],
+          "correct_index": 2,
+          "explanation": "Всего 40 вопросов, примерно по 13–14 на каждый текст."
+        },
+        {
+          "id": "rdg-skills-q5",
+          "difficulty": 3,
+          "text": "While skimming, you should pay most attention to...",
+          "options": ["Every single word", "Headings and topic sentences", "Only the numbers", "Only proper nouns"],
+          "correct_index": 1,
+          "explanation": "При skimming важны заголовки, подзаголовки и первые предложения абзацев (topic sentences)."
+        },
+        {
+          "id": "rdg-skills-q6",
+          "difficulty": 3,
+          "text": "What is the best order of techniques for answering a question about a specific detail?",
+          "options": ["Scan to locate the detail, then read carefully", "Read the whole text word by word", "Skim only", "Guess without reading"],
+          "correct_index": 0,
+          "explanation": "Сначала scan (найдите место), затем внимательно прочитайте нужное предложение."
+        },
+        {
+          "id": "rdg-skills-q7",
+          "difficulty": 4,
+          "text": "In IELTS Reading, you should NOT spend too long on one difficult question because...",
+          "options": ["There is no time limit", "Questions carry equal marks and time is limited", "Wrong answers are penalised heavily", "You can ask the examiner for help"],
+          "correct_index": 1,
+          "explanation": "Все вопросы дают одинаковое количество баллов, поэтому не застревайте на одном."
+        },
+        {
+          "id": "rdg-skills-q8",
+          "difficulty": 4,
+          "text": "A 'topic sentence' is usually found...",
+          "options": ["In the middle of the paragraph", "At the beginning of the paragraph", "Only in the conclusion", "Nowhere specific"],
+          "correct_index": 1,
+          "explanation": "Topic sentence чаще всего стоит в начале абзаца и выражает его главную мысль."
+        },
+        {
+          "id": "rdg-skills-q9",
+          "difficulty": 5,
+          "text": "Why is it useful to read the questions BEFORE reading the passage?",
+          "options": ["To know what information to look for", "It is not useful at all", "To save time by skipping the passage", "To memorise the whole text"],
+          "correct_index": 0,
+          "explanation": "Чтение вопросов заранее помогает понять, какую информацию искать (targeted scanning)."
+        },
+        {
+          "id": "rdg-skills-q10",
+          "difficulty": 5,
+          "text": "Skimming is most similar to...",
+          "options": ["Reading a dictionary entry", "Reading a newspaper to get the main idea of each article", "Memorising a poem", "Checking spelling"],
+          "correct_index": 1,
+          "explanation": "Skimming похоже на беглый просмотр газеты ради понимания сути каждой статьи."
+        }
+      ]
+    },
+    {
+      "id": "rdg-types",
+      "name": "Question types",
+      "lessons": [
+        {
+          "id": "rdg-types-l1",
+          "title": "Типы заданий в IELTS Reading",
+          "difficulty": 2,
+          "content": "В IELTS Reading встречаются разные типы заданий.\n\n<b>True / False / Not Given</b> — определите, соответствует ли утверждение тексту (True), противоречит ли (False) или информации вообще нет (Not Given).\n\n<b>Matching headings</b> — подберите заголовок к каждому абзацу; заголовков обычно больше, чем абзацев.\n\n<b>Multiple choice</b>, <b>summary completion</b> (заполнение пропусков в резюме), <b>matching information</b> (где встречается информация) и <b>sentence completion</b>.\n\n<i>Совет:</i> всегда соблюдайте ограничение по количеству слов, например <code>NO MORE THAN TWO WORDS</code>."
+        }
+      ],
+      "questions": [
+        {
+          "id": "rdg-types-q1",
+          "difficulty": 1,
+          "text": "What does 'Not Given' mean in a True/False/Not Given task?",
+          "options": ["The statement is false", "The information is not mentioned in the text", "The statement is true", "The answer is wrong"],
+          "correct_index": 1,
+          "explanation": "Not Given означает, что в тексте нет информации, подтверждающей или опровергающей утверждение."
+        },
+        {
+          "id": "rdg-types-q2",
+          "difficulty": 1,
+          "text": "In a True/False/Not Given task, 'False' means...",
+          "options": ["The text says the opposite", "The text does not mention it", "The text agrees exactly", "The answer is impossible"],
+          "correct_index": 0,
+          "explanation": "False — текст противоречит утверждению (говорит противоположное)."
+        },
+        {
+          "id": "rdg-types-q3",
+          "difficulty": 2,
+          "text": "In 'matching headings', you match headings to...",
+          "options": ["Words", "Paragraphs", "Sentences", "Numbers"],
+          "correct_index": 1,
+          "explanation": "В matching headings заголовки соотносят с абзацами (или секциями) текста."
+        },
+        {
+          "id": "rdg-types-q4",
+          "difficulty": 2,
+          "text": "What is the difference between True/False/Not Given and Yes/No/Not Given?",
+          "options": ["There is no difference", "Yes/No/Not Given refers to the writer's views", "True/False is for opinions", "Yes/No uses only two options"],
+          "correct_index": 1,
+          "explanation": "Yes/No/Not Given относится к мнениям/утверждениям автора, True/False/Not Given — к фактам."
+        },
+        {
+          "id": "rdg-types-q5",
+          "difficulty": 3,
+          "text": "In summary completion, what does 'NO MORE THAN TWO WORDS' mean?",
+          "options": ["You must write exactly two words", "You can write one or two words, but not more", "You can write any number of words", "You can leave blanks empty"],
+          "correct_index": 1,
+          "explanation": "Можно написать одно или два слова, но не больше двух."
+        },
+        {
+          "id": "rdg-types-q6",
+          "difficulty": 3,
+          "text": "In multiple choice questions, you should...",
+          "options": ["Choose all options that seem right", "Choose the option that best matches the text", "Pick the longest option", "Guess randomly"],
+          "correct_index": 1,
+          "explanation": "Выбирайте вариант, который точнее всего соответствует тексту, а не самый длинный."
+        },
+        {
+          "id": "rdg-types-q7",
+          "difficulty": 4,
+          "text": "Why are there usually MORE headings than paragraphs in matching headings?",
+          "options": ["To make the task easier", "To act as distractors", "Headings are reused", "It is a mistake in the test"],
+          "correct_index": 1,
+          "explanation": "Лишние заголовки служат отвлекающими вариантами (distractors)."
+        },
+        {
+          "id": "rdg-types-q8",
+          "difficulty": 4,
+          "text": "In 'matching information', you identify...",
+          "options": ["Which paragraph contains specific information", "The meaning of each word", "The author's biography", "The number of paragraphs"],
+          "correct_index": 0,
+          "explanation": "Matching information требует указать, в каком абзаце содержится данная информация."
+        },
+        {
+          "id": "rdg-types-q9",
+          "difficulty": 5,
+          "text": "A statement is 'Not Given' when...",
+          "options": ["It paraphrases a sentence in the text", "It partially matches but adds information the text does not state", "It directly contradicts the text", "It is clearly false"],
+          "correct_index": 1,
+          "explanation": "Если утверждение добавляет детали, которых нет в тексте, — это Not Given."
+        },
+        {
+          "id": "rdg-types-q10",
+          "difficulty": 5,
+          "text": "In sentence completion, the answer must...",
+          "options": ["Be in the same grammatical form as required by the sentence", "Be written in full sentences", "Contain no more than three words always", "Be copied from the title"],
+          "correct_index": 0,
+          "explanation": "Ответ должен грамматически вписываться в предложение (согласование числа, времени)."
+        }
+      ]
+    },
+    {
+      "id": "rdg-structure",
+      "name": "Text structure and time management",
+      "lessons": [
+        {
+          "id": "rdg-structure-l1",
+          "title": "Структура текста и управление временем",
+          "difficulty": 3,
+          "content": "Академические тексты IELTS обычно имеют <b>введение</b>, <b>основную часть</b> и <b>заключение</b>. Главная мысль абзаца часто выражена в первом предложении.\n\n<b>Управление временем:</b> на каждый из трёх текстов отводите примерно <u>20 минут</u>. Не тратьте более 1–2 минут на один вопрос — пропустите и вернитесь позже.\n\n<i>Совет:</i> за неправильные ответы баллы <b>не снимаются</b>, поэтому отвечайте на каждый вопрос.\n\nНе забывайте переносить ответы в <code>answer sheet</code> и следите за <b>орфографией</b> — ошибка в слове считается ошибкой."
+        }
+      ],
+      "questions": [
+        {
+          "id": "rdg-structure-q1",
+          "difficulty": 1,
+          "text": "How many minutes do you have for the whole IELTS Reading test?",
+          "options": ["30 minutes", "45 minutes", "60 minutes", "90 minutes"],
+          "correct_index": 2,
+          "explanation": "На весь Reading даётся 60 минут (без отдельного времени на перенос ответов)."
+        },
+        {
+          "id": "rdg-structure-q2",
+          "difficulty": 1,
+          "text": "Are marks deducted for wrong answers in IELTS Reading?",
+          "options": ["Yes, one mark each", "No, there is no negative marking", "Only for spelling mistakes", "Yes, in the last passage"],
+          "correct_index": 1,
+          "explanation": "За неверные ответы баллы не снимаются, поэтому отвечайте на все вопросы."
+        },
+        {
+          "id": "rdg-structure-q3",
+          "difficulty": 2,
+          "text": "Roughly how much time should you spend on each passage?",
+          "options": ["10 minutes", "20 minutes", "30 minutes", "45 minutes"],
+          "correct_index": 1,
+          "explanation": "Примерно по 20 минут на каждый из трёх текстов."
+        },
+        {
+          "id": "rdg-structure-q4",
+          "difficulty": 2,
+          "text": "Where do you write your final answers?",
+          "options": ["In the margins of the question booklet", "On the answer sheet", "On a separate piece of paper", "You say them aloud"],
+          "correct_index": 1,
+          "explanation": "Окончательные ответы переносятся в answer sheet."
+        },
+        {
+          "id": "rdg-structure-q5",
+          "difficulty": 3,
+          "text": "Why does spelling matter in Reading answers?",
+          "options": ["It does not matter", "A misspelt word is marked wrong", "Only capitals matter", "Spelling is checked by the examiner verbally"],
+          "correct_index": 1,
+          "explanation": "Слово с орфографической ошибкой считается неправильным ответом."
+        },
+        {
+          "id": "rdg-structure-q6",
+          "difficulty": 3,
+          "text": "If you do not know a word in the text, you should...",
+          "options": ["Stop and give up", "Try to guess its meaning from context", "Ask the examiner", "Skip the whole passage"],
+          "correct_index": 1,
+          "explanation": "Пытайтесь понять незнакомое слово по контексту, не останавливайтесь на нём."
+        },
+        {
+          "id": "rdg-structure-q7",
+          "difficulty": 4,
+          "text": "The main idea of a paragraph is usually found in...",
+          "options": ["The topic sentence", "The final full stop", "The footnotes", "The title only"],
+          "correct_index": 0,
+          "explanation": "Главная мысль абзаца обычно выражена в topic sentence (чаще в начале)."
+        },
+        {
+          "id": "rdg-structure-q8",
+          "difficulty": 4,
+          "text": "What should you do if you are running out of time?",
+          "options": ["Leave the remaining questions blank", "Answer every remaining question, even by guessing", "Rewrite earlier answers", "Ask for extra time"],
+          "correct_index": 1,
+          "explanation": "Так как штрафа за ошибку нет, лучше ответить на всё, даже наугад."
+        },
+        {
+          "id": "rdg-structure-q9",
+          "difficulty": 5,
+          "text": "A passage's title and any subheadings are most useful for...",
+          "options": ["Finding exact dates", "Getting an overview of the topic before skimming", "Checking grammar", "Counting words"],
+          "correct_index": 1,
+          "explanation": "Заголовки дают общее представление о теме ещё до чтения текста."
+        },
+        {
+          "id": "rdg-structure-q10",
+          "difficulty": 5,
+          "text": "Which strategy is most effective for the hardest passage?",
+          "options": ["Read it word by word slowly", "Use skimming and scanning, and move on from difficult questions", "Skip it entirely", "Translate it into your language"],
+          "correct_index": 1,
+          "explanation": "Даже в сложном тексте применяйте skimming/scanning и не застревайте на одном вопросе."
+        }
+      ]
+    }
+  ]
+}

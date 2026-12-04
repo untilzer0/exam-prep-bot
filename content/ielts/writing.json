@@ -1,0 +1,289 @@
+{
+  "exam_id": "ielts",
+  "subject_id": "writing",
+  "subject_name": "Writing",
+  "topics": [
+    {
+      "id": "wri-task1",
+      "name": "Writing Task 1",
+      "lessons": [
+        {
+          "id": "wri-task1-l1",
+          "title": "Task 1: описание данных",
+          "difficulty": 2,
+          "content": "В <b>Writing Task 1</b> (Academic) вам дают график, таблицу, диаграмму, карту или процесс. Нужно написать <u>минимум 150 слов</u> за примерно 20 минут.\n\nСтруктура отчёта:\n1. <b>Introduction</b> — перефразируйте задание (не копируйте слова).\n2. <b>Overview</b> — 1–2 предложения о главных тенденциях.\n3. <b>Body</b> — детали с цифрами.\n\n<i>Совет:</i> не высказывайте <b>своё мнение</b> — только описывайте данные.\n\nПолезная лексика: <code>rise</code>, <code>fall</code>, <code>fluctuate</code>, <code>remain stable</code>, <code>peak</code>, <code>decline</code>."
+        }
+      ],
+      "questions": [
+        {
+          "id": "wri-task1-q1",
+          "difficulty": 1,
+          "text": "What is the minimum word count for Writing Task 1 (Academic)?",
+          "options": ["100 words", "150 words", "200 words", "250 words"],
+          "correct_index": 1,
+          "explanation": "Минимум для Task 1 — 150 слов (Task 2 — 250 слов)."
+        },
+        {
+          "id": "wri-task1-q2",
+          "difficulty": 1,
+          "text": "In Task 1, you should include...",
+          "options": ["Your personal opinion", "An overview of main trends", "A long introduction", "Rhetorical questions"],
+          "correct_index": 1,
+          "explanation": "В отчёте нужен overview (обзор главных тенденций), а не личное мнение."
+        },
+        {
+          "id": "wri-task1-q3",
+          "difficulty": 2,
+          "text": "Which verb means 'to go down'?",
+          "options": ["Rise", "Increase", "Decline", "Grow"],
+          "correct_index": 2,
+          "explanation": "Decline = снижаться; rise/increase/grow — расти."
+        },
+        {
+          "id": "wri-task1-q4",
+          "difficulty": 2,
+          "text": "How much time should you spend on Task 1?",
+          "options": ["10 minutes", "20 minutes", "40 minutes", "60 minutes"],
+          "correct_index": 1,
+          "explanation": "На Task 1 отводите около 20 минут, на Task 2 — 40 минут."
+        },
+        {
+          "id": "wri-task1-q5",
+          "difficulty": 3,
+          "text": "The word 'fluctuate' means...",
+          "options": ["To stay the same", "To rise and fall irregularly", "To increase steadily", "To disappear"],
+          "correct_index": 1,
+          "explanation": "Fluctuate = колебаться, то расти, то падать."
+        },
+        {
+          "id": "wri-task1-q6",
+          "difficulty": 3,
+          "text": "In the introduction of Task 1, you should...",
+          "options": ["Copy the question word for word", "Paraphrase the task", "State your opinion", "List all numbers"],
+          "correct_index": 1,
+          "explanation": "Введение нужно перефразировать (paraphrase), а не копировать задание."
+        },
+        {
+          "id": "wri-task1-q7",
+          "difficulty": 4,
+          "text": "What is 'peak' in the context of describing data?",
+          "options": ["The lowest point", "The highest point", "A flat section", "The average"],
+          "correct_index": 1,
+          "explanation": "Peak — пик, высшая точка графика."
+        },
+        {
+          "id": "wri-task1-q8",
+          "difficulty": 4,
+          "text": "Which is the best description of a line that stays at the same level?",
+          "options": ["It plummeted", "It remained stable", "It soared", "It fluctuated wildly"],
+          "correct_index": 1,
+          "explanation": "Remain stable = оставаться на одном уровне."
+        },
+        {
+          "id": "wri-task1-q9",
+          "difficulty": 5,
+          "text": "In a process diagram, you should use...",
+          "options": ["Past tense and opinion", "Present simple passive and sequence words", "Future tense only", "Conditionals"],
+          "correct_index": 1,
+          "explanation": "Для описания процесса используйте Present Simple Passive и слова последовательности (first, then, next)."
+        },
+        {
+          "id": "wri-task1-q10",
+          "difficulty": 5,
+          "text": "Why is the overview important in Task 1?",
+          "options": ["It is optional", "It shows the main trends and is required for a high score", "It replaces the conclusion only", "It is only for maps"],
+          "correct_index": 1,
+          "explanation": "Overview с главными тенденциями — обязательный элемент для высокого балла."
+        }
+      ]
+    },
+    {
+      "id": "wri-task2",
+      "name": "Writing Task 2",
+      "lessons": [
+        {
+          "id": "wri-task2-l1",
+          "title": "Task 2: эссе",
+          "difficulty": 3,
+          "content": "В <b>Writing Task 2</b> нужно написать эссе объёмом <u>минимум 250 слов</u> за 40 минут. Оно составляет <b>2/3</b> балла за Writing.\n\nТипы эссе:\n- <b>Opinion</b> (agree/disagree)\n- <b>Discussion</b> (discuss both views)\n- <b>Problem/Solution</b>\n- <b>Advantages/Disadvantages</b>\n\nСтруктура: <b>Introduction</b> → 2–3 <b>body paragraphs</b> → <b>Conclusion</b>.\n\n<i>Совет:</i> в каждом абзаце одна главная мысль + примеры. Всегда пишите заключение, повторяющее вашу позицию."
+        }
+      ],
+      "questions": [
+        {
+          "id": "wri-task2-q1",
+          "difficulty": 1,
+          "text": "What is the minimum word count for Writing Task 2?",
+          "options": ["150 words", "200 words", "250 words", "300 words"],
+          "correct_index": 2,
+          "explanation": "Минимум для Task 2 — 250 слов."
+        },
+        {
+          "id": "wri-task2-q2",
+          "difficulty": 1,
+          "text": "How many minutes should you spend on Task 2?",
+          "options": ["20 minutes", "30 minutes", "40 minutes", "50 minutes"],
+          "correct_index": 2,
+          "explanation": "На Task 2 отводится 40 минут."
+        },
+        {
+          "id": "wri-task2-q3",
+          "difficulty": 2,
+          "text": "Which is the correct structure of an essay?",
+          "options": ["Introduction, body paragraphs, conclusion", "Conclusion, introduction, body", "Body only", "Introduction and conclusion only"],
+          "correct_index": 0,
+          "explanation": "Эссе строится по схеме: введение → основные абзацы → заключение."
+        },
+        {
+          "id": "wri-task2-q4",
+          "difficulty": 2,
+          "text": "In an 'opinion' essay, you should...",
+          "options": ["Give no opinion", "Clearly state your position", "Discuss only the other side", "Write in bullet points"],
+          "correct_index": 1,
+          "explanation": "В opinion-эссе нужно чётко выразить свою позицию и аргументировать её."
+        },
+        {
+          "id": "wri-task2-q5",
+          "difficulty": 3,
+          "text": "In a 'discussion' essay, you should...",
+          "options": ["Discuss both views and give your own", "Only agree", "Only disagree", "List advantages only"],
+          "correct_index": 0,
+          "explanation": "Discussion-эссе рассматривает обе точки зрения, затем вы даёте свою."
+        },
+        {
+          "id": "wri-task2-q6",
+          "difficulty": 3,
+          "text": "What should each body paragraph contain?",
+          "options": ["Many unrelated ideas", "One main idea with support and examples", "Only questions", "Only statistics"],
+          "correct_index": 1,
+          "explanation": "Каждый абзац — одна главная мысль, подкреплённая примерами."
+        },
+        {
+          "id": "wri-task2-q7",
+          "difficulty": 4,
+          "text": "Why is a conclusion important?",
+          "options": ["It is optional", "It summarises your position and gives closure", "It introduces new arguments", "It is only for long essays"],
+          "correct_index": 1,
+          "explanation": "Заключение подводит итог и повторяет вашу позицию; новые аргументы в нём не вводят."
+        },
+        {
+          "id": "wri-task2-q8",
+          "difficulty": 4,
+          "text": "Task 2 contributes what share of the Writing score?",
+          "options": ["One third", "Half", "Two thirds", "It is not scored"],
+          "correct_index": 2,
+          "explanation": "Task 2 составляет две трети балла за Writing."
+        },
+        {
+          "id": "wri-task2-q9",
+          "difficulty": 5,
+          "text": "Which is an example of a problem/solution essay question?",
+          "options": ["To what extent do you agree or disagree?", "What are the causes of this and what can be done?", "Discuss both views", "Describe the graph"],
+          "correct_index": 1,
+          "explanation": "Вопрос о причинах и решениях — это problem/solution эссе."
+        },
+        {
+          "id": "wri-task2-q10",
+          "difficulty": 5,
+          "text": "What should you avoid in academic writing?",
+          "options": ["Formal vocabulary", "Contractions and informal slang", "Linking words", "Examples"],
+          "correct_index": 1,
+          "explanation": "Избегайте сокращений (don't, can't) и разговорной лексики."
+        }
+      ]
+    },
+    {
+      "id": "wri-style",
+      "name": "Coherence and formal style",
+      "lessons": [
+        {
+          "id": "wri-style-l1",
+          "title": "Связность текста и формальный стиль",
+          "difficulty": 3,
+          "content": "<b>Coherence</b> (логичность) и <b>cohesion</b> (связность) — важные критерии оценки.\n\nИспользуйте linking words:\n- добавление: <code>furthermore</code>, <code>moreover</code>\n- контраст: <code>however</code>, <code>on the other hand</code>\n- причина/следствие: <code>therefore</code>, <code>as a result</code>\n- пример: <code>for example</code>, <code>for instance</code>\n\n<i>Совет:</i> не злоупотребляйте связками; пишите в <b>формальном</b> стиле, без сокращений, и логически разделяйте текст на абзацы."
+        }
+      ],
+      "questions": [
+        {
+          "id": "wri-style-q1",
+          "difficulty": 1,
+          "text": "Which word introduces a contrast?",
+          "options": ["Furthermore", "However", "Moreover", "Therefore"],
+          "correct_index": 1,
+          "explanation": "However вводит контраст; furthermore/moreover — добавление, therefore — следствие."
+        },
+        {
+          "id": "wri-style-q2",
+          "difficulty": 1,
+          "text": "Which word introduces a result?",
+          "options": ["However", "For example", "Therefore", "Although"],
+          "correct_index": 2,
+          "explanation": "Therefore (=следовательно) вводит результат или следствие."
+        },
+        {
+          "id": "wri-style-q3",
+          "difficulty": 2,
+          "text": "'Coherence' refers to...",
+          "options": ["The logical flow of ideas", "The number of words", "The font size", "The spelling"],
+          "correct_index": 0,
+          "explanation": "Coherence — логическая последовательность и ясность идей."
+        },
+        {
+          "id": "wri-style-q4",
+          "difficulty": 2,
+          "text": "Which is NOT a formal linking word?",
+          "options": ["Moreover", "Furthermore", "Gonna", "Consequently"],
+          "correct_index": 2,
+          "explanation": "Gonna — разговорное сокращение (going to), не используется в академическом тексте."
+        },
+        {
+          "id": "wri-style-q5",
+          "difficulty": 3,
+          "text": "Which expression introduces an example?",
+          "options": ["For instance", "In contrast", "As a result", "In conclusion"],
+          "correct_index": 0,
+          "explanation": "For instance (=например) вводит пример."
+        },
+        {
+          "id": "wri-style-q6",
+          "difficulty": 3,
+          "text": "In formal writing, you should use...",
+          "options": ["Contractions like 'don't'", "Full forms like 'do not'", "Emojis", "Text abbreviations"],
+          "correct_index": 1,
+          "explanation": "В формальном письме используются полные формы, а не сокращения."
+        },
+        {
+          "id": "wri-style-q7",
+          "difficulty": 4,
+          "text": "'Cohesion' is achieved mainly through...",
+          "options": ["Linking words and referencing", "Long sentences only", "Repeating the same word", "Random ordering"],
+          "correct_index": 0,
+          "explanation": "Cohesion достигается связками и средствами связи (местоимения, синонимы)."
+        },
+        {
+          "id": "wri-style-q8",
+          "difficulty": 4,
+          "text": "Which is a reason/result linker?",
+          "options": ["However", "In addition", "Consequently", "Nevertheless"],
+          "correct_index": 2,
+          "explanation": "Consequently — следствие; however/nevertheless — контраст, in addition — добавление."
+        },
+        {
+          "id": "wri-style-q9",
+          "difficulty": 5,
+          "text": "Using too many linking words can...",
+          "options": ["Improve your score", "Make the writing seem mechanical and lower the score", "Have no effect", "Replace the conclusion"],
+          "correct_index": 1,
+          "explanation": "Избыток связок делает текст механическим и снижает оценку за cohesion."
+        },
+        {
+          "id": "wri-style-q10",
+          "difficulty": 5,
+          "text": "Which sentence is most appropriate for academic writing?",
+          "options": ["This essay will discuss both sides of the argument.", "I'm gonna talk about both sides.", "U know, there are two sides.", "So yeah, two sides exist."],
+          "correct_index": 0,
+          "explanation": "Формальное и полное предложение соответствует академическому стилю."
+        }
+      ]
+    }
+  ]
+}

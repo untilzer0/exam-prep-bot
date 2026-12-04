@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: exam-prep-bot
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: AI_API_KEY
+        sync: false
+      - key: AI_BASE_URL
+        value: https://openrouter.ai/api/v1
+      - key: AI_MODEL
+        value: deepseek/deepseek-chat
+      - key: WEBHOOK_MODE
+        value: "1"
+      - key: ADMIN_IDS
+        value: ""

@@ -1,0 +1,289 @@
+{
+  "exam_id": "ielts",
+  "subject_id": "speaking",
+  "subject_name": "Speaking",
+  "topics": [
+    {
+      "id": "spk-part1",
+      "name": "Speaking Part 1",
+      "lessons": [
+        {
+          "id": "spk-part1-l1",
+          "title": "Part 1: введение и знакомые темы",
+          "difficulty": 1,
+          "content": "<b>Speaking Part 1</b> длится <u>4–5 минут</u>. Экзаменатор задаёт вопросы на знакомые темы: работа, учёба, дом, хобби, семья.\n\nЦель — оценить, насколько свободно и естественно вы говорите.\n\n<i>Совет:</i> отвечайте развёрнуто (2–3 предложения), не ограничивайтесь «Yes/No». Используйте <code>because</code>, <code>for example</code>, чтобы развить ответ.\n\nПример вопроса: <i>«Do you work or study?»</i> → отвечайте, чем занимаетесь, и добавьте деталь."
+        }
+      ],
+      "questions": [
+        {
+          "id": "spk-part1-q1",
+          "difficulty": 1,
+          "text": "How long does Speaking Part 1 last?",
+          "options": ["1–2 minutes", "4–5 minutes", "10 minutes", "15 minutes"],
+          "correct_index": 1,
+          "explanation": "Part 1 длится около 4–5 минут."
+        },
+        {
+          "id": "spk-part1-q2",
+          "difficulty": 1,
+          "text": "Part 1 questions are about...",
+          "options": ["Familiar everyday topics", "Abstract philosophy", "Technical science", "Politics only"],
+          "correct_index": 0,
+          "explanation": "Part 1 — знакомые бытовые темы (работа, учёба, дом, хобби)."
+        },
+        {
+          "id": "spk-part1-q3",
+          "difficulty": 2,
+          "text": "How should you answer a Part 1 question?",
+          "options": ["With just 'Yes' or 'No'", "With 2–3 sentences and a reason", "By staying silent", "By asking the examiner"],
+          "correct_index": 1,
+          "explanation": "Давайте развёрнутые ответы с пояснением, не только да/нет."
+        },
+        {
+          "id": "spk-part1-q4",
+          "difficulty": 2,
+          "text": "Which word helps you extend an answer?",
+          "options": ["Because", "Um", "Maybe", "Hmm"],
+          "correct_index": 0,
+          "explanation": "Because, for example и подобные связки помогают развить ответ."
+        },
+        {
+          "id": "spk-part1-q5",
+          "difficulty": 3,
+          "text": "In Part 1, the examiner will ask questions like...",
+          "options": ["Do you like reading?", "What is the meaning of life?", "Solve this equation", "Describe a graph"],
+          "correct_index": 0,
+          "explanation": "Part 1 — простые вопросы о вас и ваших предпочтениях."
+        },
+        {
+          "id": "spk-part1-q6",
+          "difficulty": 3,
+          "text": "A good Part 1 answer includes...",
+          "options": ["A direct answer plus a detail or reason", "Only a yes/no", "A long monologue on an unrelated topic", "A question back to the examiner"],
+          "correct_index": 0,
+          "explanation": "Прямой ответ + деталь/причина — оптимальная стратегия."
+        },
+        {
+          "id": "spk-part1-q7",
+          "difficulty": 4,
+          "text": "If you do not understand a question, you should...",
+          "options": ["Politely ask the examiner to repeat it", "Guess silently", "Change the topic", "Stay quiet"],
+          "correct_index": 0,
+          "explanation": "Вежливо попросите повторить вопрос — это нормально."
+        },
+        {
+          "id": "spk-part1-q8",
+          "difficulty": 4,
+          "text": "Speaking naturally (not memorising) is important because...",
+          "options": ["Memorised answers sound unnatural and lower the score", "It is not important", "Memorising is encouraged", "Examiners cannot tell"],
+          "correct_index": 0,
+          "explanation": "Заученные ответы звучат неестественно и снижают балл."
+        },
+        {
+          "id": "spk-part1-q9",
+          "difficulty": 5,
+          "text": "Using a range of vocabulary in Part 1...",
+          "options": ["Improves your score", "Has no effect", "Lowers your score", "Is not allowed"],
+          "correct_index": 0,
+          "explanation": "Разнообразная лексика повышает оценку за Lexical Resource."
+        },
+        {
+          "id": "spk-part1-q10",
+          "difficulty": 5,
+          "text": "Which answer best develops the question 'Do you work or study?'",
+          "options": ["I study economics at university, and I really enjoy it because...", "Yes.", "No.", "Maybe."],
+          "correct_index": 0,
+          "explanation": "Развёрнутый ответ с причиной — пример хорошего ответа в Part 1."
+        }
+      ]
+    },
+    {
+      "id": "spk-part2",
+      "name": "Speaking Part 2",
+      "lessons": [
+        {
+          "id": "spk-part2-l1",
+          "title": "Part 2: long turn (cue card)",
+          "difficulty": 2,
+          "content": "В <b>Part 2</b> вы получаете карточку (cue card) с темой и подсказками. У вас есть <u>1 минута</u> на подготовку, затем нужно говорить <u>1–2 минуты</u> без перерыва.\n\nСтруктура ответа:\n1. <b>Введение</b> — что/кто/когда.\n2. <b>Детали</b> — отвечайте на каждый пункт карточки.\n3. <b>Заключение</b> — ваши чувства/итог.\n\n<i>Совет:</i> делайте заметки ключевыми словами, а не полными предложениями."
+        }
+      ],
+      "questions": [
+        {
+          "id": "spk-part2-q1",
+          "difficulty": 1,
+          "text": "How long do you have to prepare in Part 2?",
+          "options": ["30 seconds", "1 minute", "2 minutes", "5 minutes"],
+          "correct_index": 1,
+          "explanation": "На подготовку в Part 2 даётся 1 минута."
+        },
+        {
+          "id": "spk-part2-q2",
+          "difficulty": 1,
+          "text": "How long should you speak in Part 2?",
+          "options": ["30 seconds", "1–2 minutes", "5 minutes", "10 minutes"],
+          "correct_index": 1,
+          "explanation": "В Part 2 нужно говорить 1–2 минуты."
+        },
+        {
+          "id": "spk-part2-q3",
+          "difficulty": 2,
+          "text": "What is a 'cue card'?",
+          "options": ["A card with the topic and prompts", "A list of grammar rules", "A score sheet", "A dictionary"],
+          "correct_index": 0,
+          "explanation": "Cue card — карточка с темой и подсказками для ответа."
+        },
+        {
+          "id": "spk-part2-q4",
+          "difficulty": 2,
+          "text": "During preparation, you should write...",
+          "options": ["Key words as notes", "Full sentences", "Nothing", "An essay"],
+          "correct_index": 0,
+          "explanation": "Записывайте ключевые слова, а не полные предложения."
+        },
+        {
+          "id": "spk-part2-q5",
+          "difficulty": 3,
+          "text": "The cue card usually asks you to describe...",
+          "options": ["A person, place, event, or object", "Only numbers", "Grammar rules", "Your score"],
+          "correct_index": 0,
+          "explanation": "Темы Part 2 — описать человека, место, событие, предмет и т.п."
+        },
+        {
+          "id": "spk-part2-q6",
+          "difficulty": 3,
+          "text": "A good Part 2 answer should...",
+          "options": ["Cover all the prompts on the card", "Ignore the prompts", "Be very short", "Be a list of words"],
+          "correct_index": 0,
+          "explanation": "Раскройте все пункты подсказок на карточке."
+        },
+        {
+          "id": "spk-part2-q7",
+          "difficulty": 4,
+          "text": "If you run out of things to say, you should...",
+          "options": ["Add details like feelings and examples", "Stop immediately", "Repeat one word", "Ask to stop"],
+          "correct_index": 0,
+          "explanation": "Добавляйте детали, чувства и примеры, чтобы продолжить."
+        },
+        {
+          "id": "spk-part2-q8",
+          "difficulty": 4,
+          "text": "Using a clear structure (intro, details, conclusion) in Part 2...",
+          "options": ["Helps you speak more coherently", "Is not needed", "Lowers your score", "Is forbidden"],
+          "correct_index": 0,
+          "explanation": "Чёткая структура повышает связность (coherence) ответа."
+        },
+        {
+          "id": "spk-part2-q9",
+          "difficulty": 5,
+          "text": "The examiner will usually tell you when to stop, so you should...",
+          "options": ["Keep speaking until asked to stop", "Stop after 30 seconds", "Ignore the card", "Read your notes aloud only"],
+          "correct_index": 0,
+          "explanation": "Говорите, пока экзаменатор не остановит (обычно после 2 минут)."
+        },
+        {
+          "id": "spk-part2-q10",
+          "difficulty": 5,
+          "text": "Which is the best first sentence for a Part 2 answer about a place?",
+          "options": ["I'd like to talk about a beautiful park near my home...", "Yes.", "No, I don't.", "Um, I don't know."],
+          "correct_index": 0,
+          "explanation": "Начните с введения, назвав объект, о котором будете говорить."
+        }
+      ]
+    },
+    {
+      "id": "spk-part3",
+      "name": "Speaking Part 3",
+      "lessons": [
+        {
+          "id": "spk-part3-l1",
+          "title": "Part 3: обсуждение",
+          "difficulty": 3,
+          "content": "<b>Part 3</b> длится <u>4–5 минут</u>. Экзаменатор задаёт более <b>абстрактные</b> вопросы, связанные с темой Part 2: мнения, сравнения, прогнозы, причины.\n\nПримеры вопросов:\n- <i>«How has technology changed education?»</i>\n- <i>«Do you think people will read fewer books in the future?»</i>\n\n<i>Совет:</i> стройте ответ по схеме <b>мнение → причина → пример</b>. Используйте конструкции для выражения мнения: <code>In my view</code>, <code>I believe</code>, <code>From my perspective</code>."
+        }
+      ],
+      "questions": [
+        {
+          "id": "spk-part3-q1",
+          "difficulty": 1,
+          "text": "How long does Speaking Part 3 last?",
+          "options": ["1 minute", "4–5 minutes", "10 minutes", "15 minutes"],
+          "correct_index": 1,
+          "explanation": "Part 3 длится около 4–5 минут."
+        },
+        {
+          "id": "spk-part3-q2",
+          "difficulty": 1,
+          "text": "Part 3 questions are generally...",
+          "options": ["More abstract and analytical", "Only about your hobbies", "Yes/no questions", "About spelling"],
+          "correct_index": 0,
+          "explanation": "Part 3 — более абстрактные и аналитические вопросы."
+        },
+        {
+          "id": "spk-part3-q3",
+          "difficulty": 2,
+          "text": "Which phrase expresses your opinion?",
+          "options": ["In my view", "What time is it?", "How are you?", "Where is the station?"],
+          "correct_index": 0,
+          "explanation": "In my view (=по моему мнению) выражает мнение."
+        },
+        {
+          "id": "spk-part3-q4",
+          "difficulty": 2,
+          "text": "Part 3 is linked to...",
+          "options": ["The topic of Part 2", "A random new topic", "Grammar only", "Writing Task 1"],
+          "correct_index": 0,
+          "explanation": "Part 3 развивает тему, начатую в Part 2."
+        },
+        {
+          "id": "spk-part3-q5",
+          "difficulty": 3,
+          "text": "A good structure for a Part 3 answer is...",
+          "options": ["Opinion, reason, example", "Only 'yes'", "Question, question, question", "Silence"],
+          "correct_index": 0,
+          "explanation": "Схема «мнение → причина → пример» помогает дать полный ответ."
+        },
+        {
+          "id": "spk-part3-q6",
+          "difficulty": 3,
+          "text": "Which question is typical of Part 3?",
+          "options": ["How has technology changed the way we communicate?", "Do you like tea or coffee?", "What is your name?", "Where do you live?"],
+          "correct_index": 0,
+          "explanation": "Part 3 — аналитические вопросы об обществе и тенденциях."
+        },
+        {
+          "id": "spk-part3-q7",
+          "difficulty": 4,
+          "text": "In Part 3, you may be asked to speculate about...",
+          "options": ["The future (using 'will'/'might')", "Only the past", "Your breakfast", "Numbers"],
+          "correct_index": 0,
+          "explanation": "Часто просят делать прогнозы о будущем, используя will/might."
+        },
+        {
+          "id": "spk-part3-q8",
+          "difficulty": 4,
+          "text": "Giving a balanced answer (considering both sides) in Part 3...",
+          "options": ["Shows a higher level of thinking", "Is not allowed", "Lowers your score", "Is too long"],
+          "correct_index": 0,
+          "explanation": "Рассмотрение обеих сторон демонстрирует аналитическое мышление."
+        },
+        {
+          "id": "spk-part3-q9",
+          "difficulty": 5,
+          "text": "Which phrase is best for comparing in Part 3?",
+          "options": ["Compared to the past, ...", "I like apples.", "What's your name?", "Thank you."],
+          "correct_index": 0,
+          "explanation": "Compared to the past — конструкция для сравнения."
+        },
+        {
+          "id": "spk-part3-q10",
+          "difficulty": 5,
+          "text": "If you need time to think, you can...",
+          "options": ["Use a natural filler like 'That's an interesting question...'", "Stay silent for a minute", "Walk away", "Change the topic"],
+          "correct_index": 0,
+          "explanation": "Естественная пауза-фраза даёт время подумать, не нарушая поток речи."
+        }
+      ]
+    }
+  ]
+}

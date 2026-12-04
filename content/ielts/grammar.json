@@ -1,0 +1,289 @@
+{
+  "exam_id": "ielts",
+  "subject_id": "grammar",
+  "subject_name": "Grammar",
+  "topics": [
+    {
+      "id": "grm-tenses",
+      "name": "Tenses",
+      "lessons": [
+        {
+          "id": "grm-tenses-l1",
+          "title": "Времена английского глагола",
+          "difficulty": 2,
+          "content": "Основные времена для IELTS:\n\n<b>Present Simple</b> — факты, привычки: <code>Water boils at 100°C.</code>\n<b>Present Continuous</b> — действие сейчас: <code>I am studying now.</code>\n<b>Past Simple</b> — завершённое действие: <code>She moved to London in 2020.</code>\n<b>Present Perfect</b> — связь с настоящим: <code>I have lived here for five years.</code>\n<b>Future</b> — <code>will</code> (предсказания) / <code>going to</code> (планы).\n\n<i>Совет:</i> в Task 1 для описания данных чаще всего нужны Past Simple или Present Perfect."
+        }
+      ],
+      "questions": [
+        {
+          "id": "grm-tenses-q1",
+          "difficulty": 1,
+          "text": "Which tense describes habits and general facts?",
+          "options": ["Present Simple", "Present Continuous", "Past Perfect", "Future Continuous"],
+          "correct_index": 0,
+          "explanation": "Present Simple описывает привычки и общие факты."
+        },
+        {
+          "id": "grm-tenses-q2",
+          "difficulty": 1,
+          "text": "Complete: 'She ___ to the gym every morning.'",
+          "options": ["goes", "go", "going", "gone"],
+          "correct_index": 0,
+          "explanation": "С he/she/it используется goes (Present Simple)."
+        },
+        {
+          "id": "grm-tenses-q3",
+          "difficulty": 2,
+          "text": "Which sentence uses the Present Perfect correctly?",
+          "options": ["I have lived here for five years.", "I live here since five years.", "I have live here for five years.", "I living here for five years."],
+          "correct_index": 0,
+          "explanation": "Present Perfect: have + past participle (have lived)."
+        },
+        {
+          "id": "grm-tenses-q4",
+          "difficulty": 2,
+          "text": "Complete: 'They ___ to Paris last year.'",
+          "options": ["went", "go", "gone", "going"],
+          "correct_index": 0,
+          "explanation": "Last year — маркер Past Simple: went."
+        },
+        {
+          "id": "grm-tenses-q5",
+          "difficulty": 3,
+          "text": "Which sentence describes an action happening right now?",
+          "options": ["I am reading a book at the moment.", "I read books every day.", "I have read that book.", "I will read tomorrow."],
+          "correct_index": 0,
+          "explanation": "Present Continuous (am reading) — действие сейчас."
+        },
+        {
+          "id": "grm-tenses-q6",
+          "difficulty": 3,
+          "text": "'will' is commonly used for...",
+          "options": ["Predictions and decisions made now", "Past habits", "Completed past actions", "General truths"],
+          "correct_index": 0,
+          "explanation": "Will — предсказания и спонтанные решения."
+        },
+        {
+          "id": "grm-tenses-q7",
+          "difficulty": 4,
+          "text": "'going to' is used for...",
+          "options": ["Plans and intentions", "General facts", "Past actions", "Habits"],
+          "correct_index": 0,
+          "explanation": "Going to — планы и намерения на будущее."
+        },
+        {
+          "id": "grm-tenses-q8",
+          "difficulty": 4,
+          "text": "Which time expression signals Present Perfect?",
+          "options": ["Since", "Yesterday", "Last week", "In 2010"],
+          "correct_index": 0,
+          "explanation": "Since — маркер Present Perfect (с указанием начала периода)."
+        },
+        {
+          "id": "grm-tenses-q9",
+          "difficulty": 5,
+          "text": "Which tense is best for describing a graph showing past data?",
+          "options": ["Past Simple", "Future Simple", "Present Continuous", "Present Simple (habits)"],
+          "correct_index": 0,
+          "explanation": "Для данных о прошлом в Task 1 используйте Past Simple."
+        },
+        {
+          "id": "grm-tenses-q10",
+          "difficulty": 5,
+          "text": "Complete correctly: 'By 2030, the population ___ significantly.'",
+          "options": ["will have increased", "increased", "increases", "was increasing"],
+          "correct_index": 0,
+          "explanation": "Future Perfect (will have increased) — завершение к будущему моменту."
+        }
+      ]
+    },
+    {
+      "id": "grm-conditionals",
+      "name": "Conditionals",
+      "lessons": [
+        {
+          "id": "grm-conditionals-l1",
+          "title": "Условные предложения",
+          "difficulty": 3,
+          "content": "Типы условных предложений:\n\n<b>Zero</b> — общие истины: <code>If you heat ice, it melts.</code> (Present Simple + Present Simple)\n<b>First</b> — реальное будущее: <code>If it rains, I will stay home.</code> (Present Simple + will)\n<b>Second</b> — нереальное сейчас: <code>If I were rich, I would travel.</code> (Past Simple + would)\n<b>Third</b> — нереальное прошлое: <code>If I had studied, I would have passed.</code> (Past Perfect + would have + V3)\n\n<i>Совет:</i> в Speaking и Writing 3-й тип используется для рассуждений о прошлом."
+        }
+      ],
+      "questions": [
+        {
+          "id": "grm-conditionals-q1",
+          "difficulty": 1,
+          "text": "Which conditional describes general truths?",
+          "options": ["Zero conditional", "First conditional", "Second conditional", "Third conditional"],
+          "correct_index": 0,
+          "explanation": "Zero conditional — общие истины (If + Present Simple, Present Simple)."
+        },
+        {
+          "id": "grm-conditionals-q2",
+          "difficulty": 1,
+          "text": "Complete: 'If it rains, I ___ stay home.'",
+          "options": ["will", "would", "would have", "stay"],
+          "correct_index": 0,
+          "explanation": "First conditional: If + Present Simple, will + инфинитив."
+        },
+        {
+          "id": "grm-conditionals-q3",
+          "difficulty": 2,
+          "text": "The second conditional uses which structure?",
+          "options": ["If + Past Simple, would + infinitive", "If + Present Simple, will", "If + Past Perfect, would have", "If + Present, Present"],
+          "correct_index": 0,
+          "explanation": "Second conditional: If + Past Simple, would + инфинитив."
+        },
+        {
+          "id": "grm-conditionals-q4",
+          "difficulty": 2,
+          "text": "Complete: 'If I ___ rich, I would travel the world.'",
+          "options": ["were", "am", "will be", "had been"],
+          "correct_index": 0,
+          "explanation": "Во 2-м типе с I/he/she/it используется were."
+        },
+        {
+          "id": "grm-conditionals-q5",
+          "difficulty": 3,
+          "text": "The third conditional is used for...",
+          "options": ["Unreal situations in the past", "Real future", "General truths", "Habits"],
+          "correct_index": 0,
+          "explanation": "Third conditional — нереальные ситуации в прошлом."
+        },
+        {
+          "id": "grm-conditionals-q6",
+          "difficulty": 3,
+          "text": "Complete: 'If I had studied, I ___ passed the exam.'",
+          "options": ["would have", "will", "would", "have"],
+          "correct_index": 0,
+          "explanation": "Third conditional: would have + V3."
+        },
+        {
+          "id": "grm-conditionals-q7",
+          "difficulty": 4,
+          "text": "Which sentence is a first conditional?",
+          "options": ["If you work hard, you will succeed.", "If I were you, I would go.", "If I had known, I would have come.", "If you heat water, it boils."],
+          "correct_index": 0,
+          "explanation": "First conditional: Present Simple + will."
+        },
+        {
+          "id": "grm-conditionals-q8",
+          "difficulty": 4,
+          "text": "Which sentence is a second conditional?",
+          "options": ["If I had more time, I would learn Spanish.", "If I have time, I will call.", "If I had had time, I would have called.", "If you mix red and blue, you get purple."],
+          "correct_index": 0,
+          "explanation": "Second conditional: Past Simple + would."
+        },
+        {
+          "id": "grm-conditionals-q9",
+          "difficulty": 5,
+          "text": "Which sentence expresses regret about the past?",
+          "options": ["If I had taken the job, I would have been happier.", "If I take the job, I will be happy.", "If I took the job, I would be happy.", "If you take a job, you earn money."],
+          "correct_index": 0,
+          "explanation": "Third conditional выражает сожаление о несбывшемся в прошлом."
+        },
+        {
+          "id": "grm-conditionals-q10",
+          "difficulty": 5,
+          "text": "Complete: 'If I ___ you, I would apologise.'",
+          "options": ["were", "am", "was", "be"],
+          "correct_index": 0,
+          "explanation": "If I were you — устойчивая конструкция 2-го типа."
+        }
+      ]
+    },
+    {
+      "id": "grm-articles",
+      "name": "Articles and nouns",
+      "lessons": [
+        {
+          "id": "grm-articles-l1",
+          "title": "Артикли и исчисляемость",
+          "difficulty": 3,
+          "content": "<b>A/An</b> — единственное исчисляемое, неопределённое: <code>a book</code>.\n<b>The</b> — конкретный/известный предмет: <code>the book you gave me</code>.\n<b>Без артикля</b> — множественное/неисчисляемое в общем смысле: <code>water</code>, <code>books</code>.\n\n<b>Countable</b> (можно посчитать): <code>apple, idea</code> → <code>many, few</code>.\n<b>Uncountable</b> (нельзя): <code>information, advice, money</code> → <code>much, little</code>.\n\n<i>Совет:</i> слова <code>information</code>, <code>advice</code>, <code>news</code>, <code>research</code> неисчисляемы — не ставьте <s>an information</s>."
+        }
+      ],
+      "questions": [
+        {
+          "id": "grm-articles-q1",
+          "difficulty": 1,
+          "text": "Which article do you use before a singular countable noun mentioned for the first time?",
+          "options": ["A/An", "The", "No article", "Some"],
+          "correct_index": 0,
+          "explanation": "A/an — неопределённый артикль при первом упоминании."
+        },
+        {
+          "id": "grm-articles-q2",
+          "difficulty": 1,
+          "text": "Which word is uncountable?",
+          "options": ["Information", "Apple", "Idea", "Book"],
+          "correct_index": 0,
+          "explanation": "Information — неисчисляемое (нельзя an information)."
+        },
+        {
+          "id": "grm-articles-q3",
+          "difficulty": 2,
+          "text": "Complete: 'I saw ___ interesting film last night.'",
+          "options": ["an", "a", "the", "no article"],
+          "correct_index": 0,
+          "explanation": "An — перед гласным звуком (interesting)."
+        },
+        {
+          "id": "grm-articles-q4",
+          "difficulty": 2,
+          "text": "Complete: '___ sun rises in the east.'",
+          "options": ["The", "A", "An", "No article"],
+          "correct_index": 0,
+          "explanation": "The — перед уникальными объектами (the sun, the moon)."
+        },
+        {
+          "id": "grm-articles-q5",
+          "difficulty": 3,
+          "text": "Which quantifier is used with uncountable nouns?",
+          "options": ["Much", "Many", "Few", "Several"],
+          "correct_index": 0,
+          "explanation": "Much — с неисчисляемыми (much information); many/few — с исчисляемыми."
+        },
+        {
+          "id": "grm-articles-q6",
+          "difficulty": 3,
+          "text": "Which sentence is correct?",
+          "options": ["She gave me good advice.", "She gave me a good advice.", "She gave me many advices.", "She gave me an advice."],
+          "correct_index": 0,
+          "explanation": "Advice неисчисляемо — без артикля и без s."
+        },
+        {
+          "id": "grm-articles-q7",
+          "difficulty": 4,
+          "text": "Which word is countable?",
+          "options": ["Idea", "Advice", "Furniture", "Knowledge"],
+          "correct_index": 0,
+          "explanation": "Idea — исчисляемое (an idea, many ideas)."
+        },
+        {
+          "id": "grm-articles-q8",
+          "difficulty": 4,
+          "text": "Complete: '___ water is essential for life.'",
+          "options": ["No article", "A", "An", "The"],
+          "correct_index": 0,
+          "explanation": "В общем смысле неисчисляемое water — без артикля."
+        },
+        {
+          "id": "grm-articles-q9",
+          "difficulty": 5,
+          "text": "Complete: '___ information you provided was very useful.'",
+          "options": ["The", "A", "An", "No article"],
+          "correct_index": 0,
+          "explanation": "The — конкретная информация (you provided), поэтому определённый артикль."
+        },
+        {
+          "id": "grm-articles-q10",
+          "difficulty": 5,
+          "text": "Which sentence is correct?",
+          "options": ["I have a lot of money.", "I have many moneys.", "I have a money.", "I have an money."],
+          "correct_index": 0,
+          "explanation": "Money неисчисляемо — a lot of money."
+        }
+      ]
+    }
+  ]
+}

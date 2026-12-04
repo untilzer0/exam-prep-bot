@@ -1,0 +1,289 @@
+{
+  "exam_id": "ielts",
+  "subject_id": "vocabulary",
+  "subject_name": "Vocabulary",
+  "topics": [
+    {
+      "id": "voc-academic",
+      "name": "Academic vocabulary",
+      "lessons": [
+        {
+          "id": "voc-academic-l1",
+          "title": "Академическая лексика и формальный стиль",
+          "difficulty": 2,
+          "content": "Для высокого балла IELTS нужна <b>академическая лексика</b> (Academic Word List).\n\nФормальный vs неформальный:\n- <code>obtain</code> (формально) вместо <code>get</code>\n- <code>children</code> вместо <code>kids</code>\n- <code>assist</code> вместо <code>help</code>\n- <code>significant</code> вместо <code>big</code>\n\n<i>Совет:</i> используйте <b>точные</b> слова: <code>increase</code>, <code>decline</code>, <code>contribute</code>, <code>beneficial</code>. Избегайте сленга и сокращений в Writing."
+        }
+      ],
+      "questions": [
+        {
+          "id": "voc-academic-q1",
+          "difficulty": 1,
+          "text": "Which is the more formal word for 'get'?",
+          "options": ["Obtain", "Grab", "Snag", "Cop"],
+          "correct_index": 0,
+          "explanation": "Obtain — формальный синоним get."
+        },
+        {
+          "id": "voc-academic-q2",
+          "difficulty": 1,
+          "text": "Which is the more formal word for 'help'?",
+          "options": ["Assist", "Lend a hand", "Chip in", "Pitch in"],
+          "correct_index": 0,
+          "explanation": "Assist — формальный синоним help."
+        },
+        {
+          "id": "voc-academic-q3",
+          "difficulty": 2,
+          "text": "Which word means 'to make something bigger in amount'?",
+          "options": ["Increase", "Decrease", "Reduce", "Diminish"],
+          "correct_index": 0,
+          "explanation": "Increase — увеличивать; decrease/reduce/diminish — уменьшать."
+        },
+        {
+          "id": "voc-academic-q4",
+          "difficulty": 2,
+          "text": "Which is a formal replacement for 'kids'?",
+          "options": ["Children", "Youngsters", "Lads", "Kiddos"],
+          "correct_index": 0,
+          "explanation": "Children — формальное и нейтральное слово вместо kids."
+        },
+        {
+          "id": "voc-academic-q5",
+          "difficulty": 3,
+          "text": "The word 'beneficial' means...",
+          "options": ["Harmful", "Helpful/advantageous", "Useless", "Expensive"],
+          "correct_index": 1,
+          "explanation": "Beneficial = полезный, выгодный."
+        },
+        {
+          "id": "voc-academic-q6",
+          "difficulty": 3,
+          "text": "Which word means 'important or large in size/effect'?",
+          "options": ["Significant", "Tiny", "Minor", "Trivial"],
+          "correct_index": 0,
+          "explanation": "Significant = значительный, существенный."
+        },
+        {
+          "id": "voc-academic-q7",
+          "difficulty": 4,
+          "text": "In academic writing, 'contribute' is used to mean...",
+          "options": ["To give/play a part in causing something", "To destroy", "To ignore", "To sell"],
+          "correct_index": 0,
+          "explanation": "Contribute = вносить вклад, способствовать."
+        },
+        {
+          "id": "voc-academic-q8",
+          "difficulty": 4,
+          "text": "Which word is the antonym of 'decline'?",
+          "options": ["Rise", "Fall", "Drop", "Decrease"],
+          "correct_index": 0,
+          "explanation": "Rise (рост) — антоним decline (снижение)."
+        },
+        {
+          "id": "voc-academic-q9",
+          "difficulty": 5,
+          "text": "Which sentence uses academic vocabulary best?",
+          "options": ["The study obtained significant results.", "The study got big stuff.", "The study snagged some stuff.", "The study got a lot of things."],
+          "correct_index": 0,
+          "explanation": "Obtained и significant — точная академическая лексика."
+        },
+        {
+          "id": "voc-academic-q10",
+          "difficulty": 5,
+          "text": "The phrase 'a considerable amount of' is a formal way to say...",
+          "options": ["A lot of", "A little of", "None of", "A piece of"],
+          "correct_index": 0,
+          "explanation": "A considerable amount of = большое количество (формально)."
+        }
+      ]
+    },
+    {
+      "id": "voc-collocation",
+      "name": "Collocations and phrasal verbs",
+      "lessons": [
+        {
+          "id": "voc-collocation-l1",
+          "title": "Коллокации и фразовые глаголы",
+          "difficulty": 3,
+          "content": "<b>Collocation</b> — устойчивое сочетание слов, которые звучат естественно вместе.\n\nПримеры:\n- <code>make a decision</code> (не <s>do a decision</s>)\n- <code>take responsibility</code>\n- <code>strong argument</code> (не <s>powerful argument</s>)\n- <code>highly likely</code>\n\n<b>Phrasal verbs</b> (важны для Speaking): <code>look after</code>, <code>carry out</code>, <code>put off</code>, <code>give up</code>.\n\n<i>Совет:</i> в Writing отдавайте предпочтение формальным глаголам вместо фразовых (например, <code>investigate</code> вместо <code>look into</code>)."
+        }
+      ],
+      "questions": [
+        {
+          "id": "voc-collocation-q1",
+          "difficulty": 1,
+          "text": "Which verb correctly collocates with 'a decision'?",
+          "options": ["Make", "Do", "Take off", "Run"],
+          "correct_index": 0,
+          "explanation": "Правильно: make a decision (не do)."
+        },
+        {
+          "id": "voc-collocation-q2",
+          "difficulty": 1,
+          "text": "Which verb collocates with 'responsibility'?",
+          "options": ["Take", "Make", "Do", "Go"],
+          "correct_index": 0,
+          "explanation": "Take responsibility — брать на себя ответственность."
+        },
+        {
+          "id": "voc-collocation-q3",
+          "difficulty": 2,
+          "text": "What does 'look after' mean?",
+          "options": ["To take care of", "To look for", "To ignore", "To break"],
+          "correct_index": 0,
+          "explanation": "Look after = заботиться о ком-то/чём-то."
+        },
+        {
+          "id": "voc-collocation-q4",
+          "difficulty": 2,
+          "text": "What does 'put off' mean?",
+          "options": ["To postpone", "To wear", "To extinguish", "To place"],
+          "correct_index": 0,
+          "explanation": "Put off = откладывать (переносить на позже)."
+        },
+        {
+          "id": "voc-collocation-q5",
+          "difficulty": 3,
+          "text": "Which is the correct collocation?",
+          "options": ["Strong argument", "Powerful argument", "Heavy argument", "Big argument"],
+          "correct_index": 0,
+          "explanation": "Правильно: strong argument (сильный довод)."
+        },
+        {
+          "id": "voc-collocation-q6",
+          "difficulty": 3,
+          "text": "What does 'carry out' mean?",
+          "options": ["To perform/conduct", "To carry away", "To cancel", "To hide"],
+          "correct_index": 0,
+          "explanation": "Carry out = выполнять, проводить (например, research)."
+        },
+        {
+          "id": "voc-collocation-q7",
+          "difficulty": 4,
+          "text": "What does 'give up' mean?",
+          "options": ["To stop trying", "To donate", "To give away", "To hand in"],
+          "correct_index": 0,
+          "explanation": "Give up = сдаваться, бросать."
+        },
+        {
+          "id": "voc-collocation-q8",
+          "difficulty": 4,
+          "text": "In formal writing, 'look into' is better replaced by...",
+          "options": ["Investigate", "Peek", "Stare", "Glance"],
+          "correct_index": 0,
+          "explanation": "Investigate — формальный эквивалент фразового глагола look into."
+        },
+        {
+          "id": "voc-collocation-q9",
+          "difficulty": 5,
+          "text": "Which collocation is correct?",
+          "options": ["Highly likely", "Very likely big", "Strong likely", "Much likely"],
+          "correct_index": 0,
+          "explanation": "Правильно: highly likely (весьма вероятно)."
+        },
+        {
+          "id": "voc-collocation-q10",
+          "difficulty": 5,
+          "text": "Which phrasal verb means 'to continue'?",
+          "options": ["Carry on", "Put off", "Give up", "Look after"],
+          "correct_index": 0,
+          "explanation": "Carry on = продолжать."
+        }
+      ]
+    },
+    {
+      "id": "voc-synonyms",
+      "name": "Synonyms and paraphrasing",
+      "lessons": [
+        {
+          "id": "voc-synonyms-l1",
+          "title": "Синонимы и перефразирование",
+          "difficulty": 3,
+          "content": "<b>Paraphrasing</b> — пересказ той же мысли другими словами. Это ключевой навык во всех частях IELTS.\n\nПримеры синонимов:\n- <code>important</code> = <code>crucial</code>, <code>vital</code>, <code>essential</code>\n- <code>problem</code> = <code>issue</code>, <code>challenge</code>\n- <code>show</code> = <code>demonstrate</code>, <code>illustrate</code>\n- <code>many</code> = <code>numerous</code>\n\n<i>Совет:</i> в Reading вопросы почти всегда перефразируют текст; ищите синонимы, а не точные слова."
+        }
+      ],
+      "questions": [
+        {
+          "id": "voc-synonyms-q1",
+          "difficulty": 1,
+          "text": "Which word is a synonym of 'important'?",
+          "options": ["Crucial", "Tiny", "Useless", "Rare"],
+          "correct_index": 0,
+          "explanation": "Crucial — синоним important (важный, ключевой)."
+        },
+        {
+          "id": "voc-synonyms-q2",
+          "difficulty": 1,
+          "text": "Which word is a synonym of 'problem'?",
+          "options": ["Issue", "Solution", "Answer", "Prize"],
+          "correct_index": 0,
+          "explanation": "Issue — синоним problem (проблема, вопрос)."
+        },
+        {
+          "id": "voc-synonyms-q3",
+          "difficulty": 2,
+          "text": "What is 'paraphrasing'?",
+          "options": ["Saying the same idea in different words", "Copying word for word", "Deleting text", "Translating literally"],
+          "correct_index": 0,
+          "explanation": "Paraphrasing — выражение той же мысли другими словами."
+        },
+        {
+          "id": "voc-synonyms-q4",
+          "difficulty": 2,
+          "text": "Which word is a synonym of 'show' (as in 'demonstrate')?",
+          "options": ["Illustrate", "Hide", "Break", "Lose"],
+          "correct_index": 0,
+          "explanation": "Illustrate — синоним show (показывать, иллюстрировать)."
+        },
+        {
+          "id": "voc-synonyms-q5",
+          "difficulty": 3,
+          "text": "Which word is a synonym of 'many'?",
+          "options": ["Numerous", "Few", "Scarce", "Rare"],
+          "correct_index": 0,
+          "explanation": "Numerous — синоним many (многочисленный)."
+        },
+        {
+          "id": "voc-synonyms-q6",
+          "difficulty": 3,
+          "text": "In IELTS Reading, questions usually...",
+          "options": ["Paraphrase the passage", "Copy the passage exactly", "Have no link to the text", "Use only numbers"],
+          "correct_index": 0,
+          "explanation": "Вопросы перефразируют текст, поэтому ищите синонимы."
+        },
+        {
+          "id": "voc-synonyms-q7",
+          "difficulty": 4,
+          "text": "Which is a synonym of 'essential'?",
+          "options": ["Vital", "Optional", "Minor", "Extra"],
+          "correct_index": 0,
+          "explanation": "Vital — синоним essential (необходимый, жизненно важный)."
+        },
+        {
+          "id": "voc-synonyms-q8",
+          "difficulty": 4,
+          "text": "Which is a synonym of 'challenge'?",
+          "options": ["Difficulty", "Ease", "Solution", "Comfort"],
+          "correct_index": 0,
+          "explanation": "Challenge в значении «проблема» = difficulty."
+        },
+        {
+          "id": "voc-synonyms-q9",
+          "difficulty": 5,
+          "text": "Which paraphrase best replaces 'a lot of people think'?",
+          "options": ["Many individuals believe", "People think a lot", "A lot of folks", "People stuff"],
+          "correct_index": 0,
+          "explanation": "Many individuals believe — формальное перефразирование."
+        },
+        {
+          "id": "voc-synonyms-q10",
+          "difficulty": 5,
+          "text": "Recognising synonyms is most critical in which skill?",
+          "options": ["Reading and Listening", "Only spelling", "Only handwriting", "Only pronunciation"],
+          "correct_index": 0,
+          "explanation": "Синонимы и перефразирование важнее всего в Reading и Listening."
+        }
+      ]
+    }
+  ]
+}

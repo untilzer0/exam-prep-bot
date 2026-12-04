@@ -1,0 +1,25 @@
+# Секреты и локальные данные
+.env
+data/
+*.db
+
+# Зависимости и окружение
+libs/
+.venv/
+tmp/
+__pycache__/
+*.pyc
+
+# Логи и временные файлы
+*.log
+*.err
+
+# Тестовые скрипты (не нужны на проде)
+test_api.py
+ai_test.py
+
+# Локальные скрипты запуска (для Render не нужны)
+run.bat
+run_miniapp.ps1
+start_miniapp.ps1
+set_webapp.py

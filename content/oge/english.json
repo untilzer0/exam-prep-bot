@@ -1,0 +1,289 @@
+{
+  "exam_id": "oge",
+  "subject_id": "english",
+  "subject_name": "Английский язык",
+  "topics": [
+    {
+      "id": "grammar",
+      "name": "Грамматика",
+      "lessons": [
+        {
+          "id": "eng-gr-l1",
+          "title": "Времена английского глагола",
+          "difficulty": 1,
+          "content": "<b>Present Simple</b> — регулярные действия, факты. Формула: <code>do/does</code> (в вопросах и отрицаниях). She <b>works</b>, he <b>goes</b>.\n\n<b>Past Simple</b> — завершённые действия в прошлом. Правильные глаголы: <code>+ed</code> (played, watched). Неправильные: go → went, see → saw, have → had.\n\n<b>Future Simple</b> — <code>will + V</code> (will go, will see).\n\n<b>Present Continuous</b> — действие происходит сейчас. <code>am/is/are + V-ing</code> (is reading, are playing).\n\n<b>Present Perfect</b> — результат, опыт. <code>have/has + V3</code> (have seen, has gone).\n\n<b>Модальные глаголы:</b> can (могу, умею), must (должен), should (следует), may (можно). После них — инфинитив без <i>to</i>: can swim.\n\n<b>Степени сравнения:</b> big — bigger — the biggest; interesting — more interesting — the most interesting; good — better — the best."
+        }
+      ],
+      "questions": [
+        {
+          "id": "eng-gr-q1",
+          "difficulty": 1,
+          "text": "She ___ to school every day.",
+          "options": ["go", "goes", "going", "gone"],
+          "correct_index": 1,
+          "explanation": "Present Simple, 3-е лицо — goes."
+        },
+        {
+          "id": "eng-gr-q2",
+          "difficulty": 1,
+          "text": "They ___ football yesterday.",
+          "options": ["play", "played", "plays", "playing"],
+          "correct_index": 1,
+          "explanation": "Past Simple — played."
+        },
+        {
+          "id": "eng-gr-q3",
+          "difficulty": 2,
+          "text": "I ___ a new film tomorrow.",
+          "options": ["see", "will see", "saw", "seen"],
+          "correct_index": 1,
+          "explanation": "Future Simple — will see."
+        },
+        {
+          "id": "eng-gr-q4",
+          "difficulty": 2,
+          "text": "Look! The children ___ in the park now.",
+          "options": ["play", "are playing", "played", "plays"],
+          "correct_index": 1,
+          "explanation": "Present Continuous — действие сейчас."
+        },
+        {
+          "id": "eng-gr-q5",
+          "difficulty": 3,
+          "text": "She ___ already ___ her homework.",
+          "options": ["has / done", "have / do", "did / do", "is / doing"],
+          "correct_index": 0,
+          "explanation": "Present Perfect — has done."
+        },
+        {
+          "id": "eng-gr-q6",
+          "difficulty": 3,
+          "text": "You ___ wear a helmet on a motorbike. It's the rule.",
+          "options": ["can", "must", "may", "would"],
+          "correct_index": 1,
+          "explanation": "Обязанность — must."
+        },
+        {
+          "id": "eng-gr-q7",
+          "difficulty": 4,
+          "text": "This book is ___ than that one.",
+          "options": ["more interesting", "most interesting", "interesting", "the interesting"],
+          "correct_index": 0,
+          "explanation": "Сравнительная степень — more interesting."
+        },
+        {
+          "id": "eng-gr-q8",
+          "difficulty": 4,
+          "text": "He is the ___ student in our class.",
+          "options": ["good", "better", "best", "well"],
+          "correct_index": 2,
+          "explanation": "Превосходная степень good — the best."
+        },
+        {
+          "id": "eng-gr-q9",
+          "difficulty": 5,
+          "text": "I ___ swim when I was five years old.",
+          "options": ["can", "could", "must", "may"],
+          "correct_index": 1,
+          "explanation": "Прошедшее время от can — could."
+        },
+        {
+          "id": "eng-gr-q10",
+          "difficulty": 5,
+          "text": "We ___ to the cinema last weekend.",
+          "options": ["go", "went", "gone", "going"],
+          "correct_index": 1,
+          "explanation": "Past Simple неправильного глагола go — went."
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "name": "Лексика",
+      "lessons": [
+        {
+          "id": "eng-voc-l1",
+          "title": "Лексика и словообразование",
+          "difficulty": 2,
+          "content": "<b>Словообразование</b> — создание новых слов с помощью приставок и суффиксов.\n\n<b>Суффиксы существительных:</b> -tion (inform → information), -ment (develop → development), -ness (happy → happiness), -er/-or (teach → teacher), -ity (active → activity).\n\n<b>Суффиксы прилагательных:</b> -ful (use → useful), -less (use → useless), -able (enjoy → enjoyable), -ous (danger → dangerous), -ive (act → active).\n\n<b>Суффиксы наречий:</b> -ly (quick → quickly, happy → happily).\n\n<b>Отрицательные приставки:</b> un- (happy → unhappy), in- (correct → incorrect), im- (possible → impossible), dis- (agree → disagree), ir- (regular → irregular).\n\n<b>Синонимы и антонимы:</b> big — large (синонимы), big — small (антонимы).\n\n<b>Устойчивые выражения:</b> <code>make a decision</code> (принять решение), <code>do homework</code> (делать уроки), <code>take part</code> (участвовать)."
+        }
+      ],
+      "questions": [
+        {
+          "id": "eng-voc-q1",
+          "difficulty": 1,
+          "text": "Какое слово образовано от глагола «teach»?",
+          "options": ["teacher", "teachness", "teachful", "teachment"],
+          "correct_index": 0,
+          "explanation": "teach + -er = teacher (учитель)."
+        },
+        {
+          "id": "eng-voc-q2",
+          "difficulty": 1,
+          "text": "Антоним слова «big» — это...",
+          "options": ["large", "small", "huge", "great"],
+          "correct_index": 1,
+          "explanation": "Антоним big — small."
+        },
+        {
+          "id": "eng-voc-q3",
+          "difficulty": 2,
+          "text": "Прилагательное от слова «use» с суффиксом -ful — это...",
+          "options": ["useful", "useless", "using", "user"],
+          "correct_index": 0,
+          "explanation": "use + -ful = useful (полезный)."
+        },
+        {
+          "id": "eng-voc-q4",
+          "difficulty": 2,
+          "text": "Наречие от прилагательного «quick» — это...",
+          "options": ["quickness", "quickly", "quicker", "quickful"],
+          "correct_index": 1,
+          "explanation": "quick + -ly = quickly (быстро)."
+        },
+        {
+          "id": "eng-voc-q5",
+          "difficulty": 3,
+          "text": "Отрицательная форма слова «possible» — это...",
+          "options": ["unpossible", "impossible", "dispossible", "inpossible"],
+          "correct_index": 1,
+          "explanation": "possible → impossible (приставка im-)."
+        },
+        {
+          "id": "eng-voc-q6",
+          "difficulty": 3,
+          "text": "Существительное от «happy» с суффиксом -ness — это...",
+          "options": ["happyness", "happiness", "happily", "happiful"],
+          "correct_index": 1,
+          "explanation": "happy + -ness = happiness (счастье)."
+        },
+        {
+          "id": "eng-voc-q7",
+          "difficulty": 4,
+          "text": "Синоним слова «large» — это...",
+          "options": ["small", "big", "tiny", "little"],
+          "correct_index": 1,
+          "explanation": "Синоним large — big."
+        },
+        {
+          "id": "eng-voc-q8",
+          "difficulty": 4,
+          "text": "Существительное от «inform» — это...",
+          "options": ["informal", "information", "informingly", "informer"],
+          "correct_index": 1,
+          "explanation": "inform + -tion = information (информация)."
+        },
+        {
+          "id": "eng-voc-q9",
+          "difficulty": 5,
+          "text": "Отрицательная форма слова «correct» — это...",
+          "options": ["uncorrect", "incorrect", "discorrect", "imcorrect"],
+          "correct_index": 1,
+          "explanation": "correct → incorrect (приставка in-)."
+        },
+        {
+          "id": "eng-voc-q10",
+          "difficulty": 5,
+          "text": "Какое устойчивое выражение означает «принять решение»?",
+          "options": ["do a decision", "make a decision", "take a decision", "have a decision"],
+          "correct_index": 1,
+          "explanation": "Устойчивое выражение — make a decision."
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "name": "Чтение и аудирование",
+      "lessons": [
+        {
+          "id": "eng-rd-l1",
+          "title": "Чтение и понимание текста",
+          "difficulty": 3,
+          "content": "<b>Чтение</b> — раздел ОГЭ, проверяющий понимание основного содержания, запрашиваемой информации и деталей текста.\n\n<b>Стратегии чтения:</b>\n• <u>Skimming</u> — беглый просмотр для понимания общей темы текста.\n• <u>Scanning</u> — поиск конкретной информации (имена, даты, числа).\n• <u>Detailed reading</u> — внимательное чтение для понимания деталей.\n\n<b>Типы заданий:</b> соотнесение заголовков с текстами, выбор верного варианта (True/False/Not Stated), восстановление пропусков.\n\n<b>Полезные слова-связки:</b> however (однако), therefore (следовательно), although (хотя), because (потому что), while (в то время как).\n\n<b>Аудирование</b> — восприятие текста на слух. Важно слушать ключевые слова и цифры, не пытаться понять каждое слово.\n\n<i>Совет:</i> сначала читай вопросы, затем ищи ответы в тексте. В вариантах ответов часто используются синонимы, а не точные слова из текста."
+        }
+      ],
+      "questions": [
+        {
+          "id": "eng-rd-q1",
+          "difficulty": 1,
+          "text": "Стратегия skimming означает...",
+          "options": ["Беглый просмотр для понимания общей темы", "Поиск конкретной информации", "Внимательное чтение деталей", "Запись новых слов"],
+          "correct_index": 0,
+          "explanation": "Skimming — беглое чтение для общей темы."
+        },
+        {
+          "id": "eng-rd-q2",
+          "difficulty": 1,
+          "text": "Стратегия scanning означает...",
+          "options": ["Понимание общей темы", "Поиск конкретной информации", "Запоминание наизусть", "Чтение вслух"],
+          "correct_index": 1,
+          "explanation": "Scanning — поиск конкретных фактов (даты, имена)."
+        },
+        {
+          "id": "eng-rd-q3",
+          "difficulty": 2,
+          "text": "Слово «however» переводится как...",
+          "options": ["Потому что", "Однако", "Хотя", "Следовательно"],
+          "correct_index": 1,
+          "explanation": "however — однако."
+        },
+        {
+          "id": "eng-rd-q4",
+          "difficulty": 2,
+          "text": "Слово «therefore» переводится как...",
+          "options": ["Однако", "Следовательно", "Хотя", "В то время как"],
+          "correct_index": 1,
+          "explanation": "therefore — следовательно."
+        },
+        {
+          "id": "eng-rd-q5",
+          "difficulty": 3,
+          "text": "В задании True/False/Not Stated ответ «Not Stated» означает, что...",
+          "options": ["Утверждение верно", "Утверждение неверно", "В тексте нет информации", "Утверждение частично верно"],
+          "correct_index": 2,
+          "explanation": "Not Stated — информация отсутствует в тексте."
+        },
+        {
+          "id": "eng-rd-q6",
+          "difficulty": 3,
+          "text": "Слово «although» переводится как...",
+          "options": ["Хотя", "Потому что", "Однако", "Поэтому"],
+          "correct_index": 0,
+          "explanation": "although — хотя."
+        },
+        {
+          "id": "eng-rd-q7",
+          "difficulty": 4,
+          "text": "При выполнении задания на чтение рекомендуется сначала...",
+          "options": ["Читать весь текст медленно", "Прочитать вопросы", "Выучить текст наизусть", "Переписать текст"],
+          "correct_index": 1,
+          "explanation": "Сначала читаем вопросы, затем ищем ответы в тексте."
+        },
+        {
+          "id": "eng-rd-q8",
+          "difficulty": 4,
+          "text": "Слово «while» в значении «в то время как» — это...",
+          "options": ["Союз", "Глагол", "Предлог", "Прилагательное"],
+          "correct_index": 0,
+          "explanation": "while — союз «в то время как»."
+        },
+        {
+          "id": "eng-rd-q9",
+          "difficulty": 5,
+          "text": "В вариантах ответов на чтение часто используются...",
+          "options": ["Только точные слова из текста", "Синонимы слов из текста", "Только числа", "Только имена"],
+          "correct_index": 1,
+          "explanation": "В ответах часто применяются синонимы, а не точные слова."
+        },
+        {
+          "id": "eng-rd-q10",
+          "difficulty": 5,
+          "text": "Слово «because» переводится как...",
+          "options": ["Потому что", "Хотя", "Однако", "Следовательно"],
+          "correct_index": 0,
+          "explanation": "because — потому что."
+        }
+      ]
+    }
+  ]
+}
