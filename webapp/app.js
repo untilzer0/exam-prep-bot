@@ -10,6 +10,7 @@ const content = $("#content");
 const backBtn = $("#backBtn");
 const headerTitle = $("#headerTitle");
 const loader = $("#loader");
+const bottomnav = $("#bottomnav");
 
 const state = {
   init: null,
@@ -69,6 +70,8 @@ function go(view) {
   if (view !== "home" && view !== "examSelect") state.navStack.push(currentView);
   currentView = view;
   current.render();
+  highlightNav(view);
+  setNavVisible(view !== "examSelect" && view !== "subjectSelect");
   window.scrollTo(0, 0);
 }
 
@@ -84,6 +87,35 @@ function back() {
 }
 backBtn.addEventListener("click", back);
 
+// ---------- нижняя навигация ----------
+const TAB_MAP = {
+  home: "home",
+  lessons: "lessons", lesson: "lessons",
+  test: "test",
+  ai: "ai",
+  more: "more", progress: "more", subscribe: "more", settings: "more",
+};
+
+function highlightNav(view) {
+  const tab = TAB_MAP[view] || "home";
+  document.querySelectorAll(".nav-item").forEach((b) =>
+    b.classList.toggle("active", b.dataset.view === tab));
+}
+
+function setNavVisible(show) {
+  if (bottomnav) bottomnav.style.display = show ? "flex" : "none";
+}
+
+function navTo(view) {
+  state.navStack = [];
+  if (view === "test") { startTest(); return; }
+  go(view);
+}
+
+document.querySelectorAll(".nav-item").forEach((b) => {
+  b.addEventListener("click", () => navTo(b.dataset.view));
+});
+
 // ---------- Утилиты отображения ----------
 
 function limitBlock(field, used, limit) {
@@ -97,8 +129,8 @@ function limitBlock(field, used, limit) {
 
 function statusPill(subscribed) {
   return subscribed
-    ? '<span class="badge-pill">💎 Подписка</span>'
-    : '<span class="badge-pill" style="background:#888">🎁 Бесплатно</span>';
+    ? '<span class="badge-pill green">💎 Подписка</span>'
+    : '<span class="badge-pill gray">🎁 Бесплатно</span>';
 }
 
 // ---------- ЭКРАН: загрузка ----------
@@ -123,7 +155,7 @@ views.examSelect = {
         <span class="sub">${e.desc}</span>
       </button>`).join("");
     content.innerHTML = `<h2 style="margin-bottom:8px">С чего начнём? 🎯</h2>
-      <p style="color:var(--tg-theme-hint-color);margin-bottom:16px">Выбери экзамен, к которому готовишься.</p>
+      <p style="color:var(--muted);margin-bottom:16px">Выбери экзамен, к которому готовишься.</p>
       <div class="grid">${tiles}</div>`;
   },
 };
@@ -135,6 +167,7 @@ async function pickExam(examId) {
     state.init.subject_id = null;
     state.subjectList = d.subjects;
     state.pendingExam = examId;
+    setNavVisible(false);
     views.subjectSelect.render();
   } catch (e) { showToast("Ошибка: " + e.message); }
 }
@@ -152,7 +185,7 @@ views.subjectSelect = {
         <span>${name}</span>
       </button>`).join("");
     content.innerHTML = `<h2 style="margin-bottom:8px">Выбери предмет</h2>
-      <p style="color:var(--tg-theme-hint-color);margin-bottom:16px">Что будешь изучать?</p>
+      <p style="color:var(--muted);margin-bottom:16px">Что будешь изучать?</p>
       <div class="grid">${tiles}</div>
       <button class="btn ghost" onclick="go('examSelect')">⬅️ Сменить экзамен</button>`;
   },
@@ -176,21 +209,35 @@ views.home = {
     const exam = i.exams[i.exam_id];
     const subj = exam ? exam.subjects[i.subject_id] : "";
     setHeader("Подготовка");
+
+    if (!i.exam_id || !i.subject_id) {
+      content.innerHTML = `
+        <div class="card" style="text-align:center;padding:30px 16px">
+          <div style="font-size:46px">🎓</div>
+          <h2 style="margin:10px 0 6px">Выбери экзамен</h2>
+          <p>Укажи, к чему готовишься — IELTS, ОГЭ, ЕГЭ или ПДД.</p>
+        </div>
+        <button class="btn" onclick="go('examSelect')">🎯 Выбрать экзамен</button>`;
+      return;
+    }
+
     content.innerHTML = `
       <div class="card">
-        <div style="display:flex;justify-content:space-between;align-items:center">
-          <h2>${exam ? exam.emoji + " " + exam.name : "—"}</h2>
+        <div class="row-between">
+          <div>
+            <div class="muted" style="font-size:12px">Экзамен</div>
+            <div style="font-size:18px;font-weight:800">${exam.emoji} ${exam.name}</div>
+          </div>
           ${statusPill(i.subscribed)}
         </div>
-        <p>Предмет: <b>${subj || "не выбран"}</b></p>
+        <p style="margin-top:8px">Предмет: <b style="color:var(--text)">${subj}</b></p>
       </div>
+      <div class="section-title">Начать</div>
       <div class="grid">
         <button class="tile" onclick="go('lessons')"><span class="emoji">📚</span><b>Уроки</b><span class="sub">Теория по темам</span></button>
-        <button class="tile" onclick="startTest()"><span class="emoji">📝</span><b>Тест</b><span class="sub">С адаптивной сложностью</span></button>
+        <button class="tile" onclick="startTest()"><span class="emoji">📝</span><b>Тест</b><span class="sub">Адаптивная сложность</span></button>
         <button class="tile" onclick="go('ai')"><span class="emoji">🤖</span><b>ИИ-помощник</b><span class="sub">Объяснит любую тему</span></button>
         <button class="tile" onclick="go('progress')"><span class="emoji">📊</span><b>Прогресс</b><span class="sub">Твои результаты</span></button>
-        <button class="tile" onclick="go('subscribe')"><span class="emoji">💎</span><b>Подписка</b><span class="sub">Безлимит доступа</span></button>
-        <button class="tile" onclick="go('settings')"><span class="emoji">⚙️</span><b>Настройки</b><span class="sub">Сменить предмет</span></button>
       </div>`;
   },
 };
@@ -209,7 +256,7 @@ views.lessons = {
           <span class="badge">${"⭐".repeat(l.difficulty)}</span>
         </button>`).join("");
       content.innerHTML = `<h2 style="margin-bottom:8px">${esc(d.subject_name)}</h2>
-        <p style="color:var(--tg-theme-hint-color);margin-bottom:12px">${d.lessons.length} уроков</p>
+        <p style="color:var(--muted);margin-bottom:12px">${d.lessons.length} уроков</p>
         ${items || '<p>Уроков пока нет.</p>'}
         <button class="btn" onclick="startTest()">📝 Пройти тест</button>`;
     } catch (e) {
@@ -252,6 +299,7 @@ async function startTest() {
   try {
     const d = await api("/api/test/start", "POST", {});
     state.test = { ...d, answered: false };
+    highlightNav("test");
     views.test.render();
   } catch (e) {
     if (e.data && e.data.error === "limit") {
@@ -479,8 +527,38 @@ function changeSubject() {
   const examId = state.init.exam_id;
   state.pendingExam = examId;
   state.subjectList = state.init.exams[examId].subjects;
+  setNavVisible(false);
   views.subjectSelect.render();
 }
+
+// ---------- ЭКРАН: ещё ----------
+
+views.more = {
+  render() {
+    const i = state.init;
+    setHeader("Ещё");
+    content.innerHTML = `
+      <div class="card">
+        <div class="row-between">
+          <div>
+            <div class="muted" style="font-size:12px">Статус</div>
+            <div style="font-size:16px;font-weight:700">${i.subscribed ? "💎 Подписка активна" : "🎁 Бесплатный тариф"}</div>
+          </div>
+          ${statusPill(i.subscribed)}
+        </div>
+      </div>
+      <div class="section-title">Разделы</div>
+      <div class="menu-list">
+        <button class="menu-item" onclick="go('progress')"><span class="mi-ico">📊</span><span>Прогресс</span><span class="chev">›</span></button>
+        <button class="menu-item" onclick="go('subscribe')"><span class="mi-ico">💎</span><span>Подписка</span><span class="chev">›</span></button>
+        <button class="menu-item" onclick="go('settings')"><span class="mi-ico">⚙️</span><span>Сменить экзамен / предмет</span><span class="chev">›</span></button>
+      </div>
+      <div class="section-title">О боте</div>
+      <div class="card">
+        <p>Подготовка к IELTS, ОГЭ, ЕГЭ и ПДД: уроки, тесты с адаптивной сложностью и ИИ-помощник на DeepSeek.</p>
+      </div>`;
+  },
+};
 
 // ---------- запуск ----------
 
@@ -488,7 +566,7 @@ async function refreshInit() {
   try {
     state.init = await api("/api/init", "POST", {});
   } catch (e) {
-    content.innerHTML = `<p>Не удалось авторизоваться. Открой приложение из Telegram (кнопка «Открыть приложение»).</p><p style="color:var(--tg-theme-hint-color)">${esc(e.message)}</p>`;
+    content.innerHTML = `<p>Не удалось авторизоваться. Открой приложение из Telegram (кнопка «Открыть приложение»).</p><p style="color:var(--muted)">${esc(e.message)}</p>`;
     return false;
   }
   return true;
@@ -516,6 +594,7 @@ window.selectPlan = selectPlan;
 window.buyPlan = buyPlan;
 window.changeSubject = changeSubject;
 window.go = go;
+window.navTo = navTo;
 window.views = views;
 
 boot();
