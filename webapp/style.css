@@ -265,6 +265,32 @@ header {
 .stat-row .v { font-weight: 700; }
 .stars { letter-spacing: 2px; }
 
+/* ---------- чипы выбора (экзамен/предмет) ---------- */
+.chip-scroll {
+  display: flex; gap: 8px; overflow-x: auto; padding: 4px 2px 12px;
+  -webkit-overflow-scrolling: touch; scrollbar-width: none;
+}
+.chip-scroll::-webkit-scrollbar { display: none; }
+.chip {
+  flex-shrink: 0; border: 1px solid var(--border); background: var(--card);
+  color: var(--muted); border-radius: 999px; padding: 8px 15px;
+  font-size: 13px; font-weight: 600; cursor: pointer; white-space: nowrap;
+  box-shadow: var(--shadow-sm);
+  transition: all .18s var(--ease);
+}
+.chip:active { transform: scale(.95); }
+.chip.active { background: var(--accent); color: #fff; border-color: var(--accent); box-shadow: var(--glow); }
+
+/* ---------- прогресс-бар ---------- */
+.bar {
+  height: 8px; border-radius: 6px; background: var(--border); margin-top: 10px; overflow: hidden;
+}
+.bar-fill {
+  height: 100%; border-radius: 6px;
+  background: linear-gradient(90deg, var(--accent-2), var(--accent));
+  transition: width .5s var(--ease);
+}
+
 /* ---------- меню «Ещё» ---------- */
 .menu-list { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
 .menu-item {

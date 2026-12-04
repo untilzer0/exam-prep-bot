@@ -1,4 +1,6 @@
 """Клиент ИИ-помощника (DeepSeek / OpenRouter, OpenAI-совместимый API)."""
+import json
+import re
 import httpx
 import config
 
@@ -11,6 +13,16 @@ SYSTEM_PROMPT = (
     "Будь кратким и структурированным, используй списки. Если вопрос вне учебной тематики, "
     "мягко верни разговор к подготовке к экзаменам."
 )
+
+
+def _extract_json(text: str) -> dict:
+    """Достать первый JSON-объект из ответа ИИ (убирает markdown-ограждения)."""
+    text = re.sub(r"```(?:json)?", "", text).strip()
+    start = text.find("{")
+    end = text.rfind("}")
+    if start == -1 or end == -1 or end <= start:
+        raise ValueError("JSON not found in AI reply")
+    return json.loads(text[start:end + 1])
 
 
 class AIClient:
@@ -75,6 +87,34 @@ class AIClient:
 
     async def answer_free(self, question: str) -> str:
         return await self.chat([{"role": "user", "content": question}])
+
+    async def generate_questions(self, exam_name: str, subject_name: str,
+                                 difficulty: int, count: int = 5,
+                                 topics: list[str] | None = None) -> list[dict]:
+        """Сгенерировать тестовые вопросы ИИ под уровень знаний ученика."""
+        topic_str = ", ".join(topics) if topics else "по всему курсу"
+        level_hint = {
+            1: "базовые определения и самые простые понятия",
+            2: "простые базовые задания",
+            3: "задания среднего уровня",
+            4: "достаточно сложные задания",
+            5: "продвинутые и сложные задания",
+        }.get(difficulty, "задания среднего уровня")
+
+        prompt = (
+            f"Ты — составитель заданий для подготовки к экзамену {exam_name}.\n"
+            f"Предмет: «{subject_name}». Темы: {topic_str}.\n"
+            f"Уровень знаний ученика: {difficulty}/5 ({level_hint}).\n\n"
+            f"Сгенерируй ровно {count} вопросов, которые точно соответствуют этому уровню.\n"
+            f"Требования: ровно 4 варианта ответа, ровно один правильный, "
+            f"и краткое объяснение правильного ответа.\n\n"
+            f"Верни СТРОГО ТОЛЬКО валидный JSON (без markdown и пояснений):\n"
+            f'{{"questions":[{{"text":"...","options":["...","...","...","..."],'
+            f'"correct_index":0,"explanation":"..."}}]}}'
+        )
+        reply = await self.chat([{"role": "user", "content": prompt}], max_tokens=1600)
+        data = _extract_json(reply)
+        return data.get("questions", [])
 
 
 ai_client = AIClient()

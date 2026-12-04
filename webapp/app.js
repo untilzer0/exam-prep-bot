@@ -18,6 +18,8 @@ const state = {
   test: null,          // текущий тест
   aiMessages: [],      // история чата ИИ
   selectedPlan: null,
+  progressExam: null,      // выбранный экзамен на экране прогресса
+  progressSubject: null,   // выбранный предмет на экране прогресса
 };
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) =>
@@ -306,6 +308,11 @@ views.lesson = {
 // ---------- ЭКРАН: тест ----------
 
 async function startTest() {
+  setHeader("Тест", "home");
+  content.innerHTML = `<div class="card" style="text-align:center;padding:42px 16px">
+    <div style="font-size:36px">🤖</div>
+    <p style="margin-top:10px">Готовлю персональные вопросы под твой уровень…</p>
+  </div>`;
   try {
     const d = await api("/api/test/start", "POST", {});
     state.test = { ...d, answered: false };
@@ -327,7 +334,7 @@ views.test = {
     const q = t.question;
     setHeader(`Тест ${t.index + 1}/${t.total}`, "home");
     content.innerHTML = `
-      <p class="q-meta">Сложность ${"⭐".repeat(q.difficulty)}</p>
+      <p class="q-meta">${t.ai_generated ? "🤖 Вопросы подобраны ИИ · " : ""}Сложность ${"⭐".repeat(q.difficulty)}</p>
       <div class="q-text">${esc(q.text)}</div>
       <div id="options">${q.options.map((o, i) => `
         <button class="option" data-i="${i}" onclick="answer(${i})">${esc(o)}</button>`).join("")}
@@ -440,31 +447,71 @@ async function sendAI() {
 // ---------- ЭКРАН: прогресс ----------
 
 views.progress = {
-  async render() {
+  render() {
+    const i = state.init;
+    const curExam = state.progressExam || i.exam_id;
+    const curSubject = state.progressSubject || i.subject_id;
     setHeader("Прогресс", "home");
-    content.innerHTML = skeleton(1, "line") + skeleton(2, "tall");
+
+    const examChips = Object.entries(i.exams).map(([id, e]) =>
+      `<button class="chip ${id === curExam ? "active" : ""}" onclick="selectProgressExam('${id}')">${e.emoji} ${e.name}</button>`).join("");
+
+    const subjects = i.exams[curExam]?.subjects || {};
+    const subjChips = Object.entries(subjects).map(([id, name]) =>
+      `<button class="chip ${id === curSubject ? "active" : ""}" onclick="selectProgressSubject('${id}')">${name}</button>`).join("");
+
+    content.innerHTML = `
+      <div class="chip-scroll">${examChips}</div>
+      <div class="chip-scroll">${subjChips}</div>
+      <div id="progressBody">${skeleton(1, "line") + skeleton(2, "tall")}</div>`;
+
+    views.progress.loadStats(curExam, curSubject);
+  },
+
+  async loadStats(examId, subjectId) {
+    const body = document.getElementById("progressBody");
+    if (!body) return;
     try {
-      const d = await api("/api/progress");
-      content.innerHTML = `
+      const d = await api(`/api/progress?exam_id=${examId}&subject_id=${subjectId}`);
+      const dl = d.difficulty;
+      const dlabels = { 1: "Начинающий", 2: "Базовый", 3: "Средний", 4: "Уверенный", 5: "Продвинутый" };
+      body.innerHTML = `
         <div class="card">
-          <h2>${esc(d.subject_name)}</h2>
+          <h2>${esc(d.exam_name)} · ${esc(d.subject_name)}</h2>
           <p>${statusPill(d.subscribed)}</p>
         </div>
         <div class="card">
-          <div class="stat-row"><span>🎯 Сложность</span><span class="v stars">${"⭐".repeat(d.difficulty)}</span></div>
-          <div class="stat-row"><span>✅ Уроков пройдено</span><span class="v">${d.lessons_done}</span></div>
-          <div class="stat-row"><span>📝 Тестов решено</span><span class="v">${d.tests_taken}</span></div>
-          <div class="stat-row"><span>🎯 Точность</span><span class="v">${d.accuracy}%</span></div>
+          <div class="section-title" style="margin-top:0">Уровень знаний</div>
+          <div style="font-size:22px;font-weight:800">${"⭐".repeat(dl)}</div>
+          <p class="muted">${dlabels[dl] || "—"} · уровень ${dl}/5</p>
         </div>
         <div class="card">
-          <h2>Сегодня использовано</h2>
-          <div class="stat-row"><span>Уроки</span><span class="v">${d.usage.lessons}</span></div>
-          <div class="stat-row"><span>Тесты</span><span class="v">${d.usage.tests}</span></div>
-          <div class="stat-row"><span>Сообщения ИИ</span><span class="v">${d.usage.ai_messages}</span></div>
+          <div class="section-title" style="margin-top:0">Точность ответов</div>
+          <div style="font-size:22px;font-weight:800">${d.accuracy}%</div>
+          <div class="bar"><div class="bar-fill" style="width:${d.accuracy}%"></div></div>
+        </div>
+        <div class="card">
+          <div class="stat-row"><span>✅ Уроков пройдено</span><span class="v">${d.lessons_done}</span></div>
+          <div class="stat-row"><span>📝 Тестов решено</span><span class="v">${d.tests_taken}</span></div>
+          <div class="stat-row"><span>🎯 Верных ответов</span><span class="v">${d.correct}/${d.total_answered}</span></div>
         </div>`;
-    } catch (e) { content.innerHTML = `<p>Ошибка: ${esc(e.message)}</p>`; }
+    } catch (e) {
+      body.innerHTML = `<p class="muted">Ошибка: ${esc(e.message)}</p>`;
+    }
   },
 };
+
+function selectProgressExam(examId) {
+  state.progressExam = examId;
+  const subjects = state.init.exams[examId].subjects;
+  state.progressSubject = Object.keys(subjects)[0];
+  views.progress.render();
+}
+
+function selectProgressSubject(subjectId) {
+  state.progressSubject = subjectId;
+  views.progress.render();
+}
 
 // ---------- ЭКРАН: подписка ----------
 
@@ -605,6 +652,8 @@ window.buyPlan = buyPlan;
 window.changeSubject = changeSubject;
 window.go = go;
 window.navTo = navTo;
+window.selectProgressExam = selectProgressExam;
+window.selectProgressSubject = selectProgressSubject;
 window.views = views;
 
 boot();

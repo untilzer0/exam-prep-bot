@@ -212,7 +212,28 @@ async def api_test_start(request: web.Request):
                                   "limit": config.FREE_DAILY_TESTS}, status=429)
 
     difficulty = await db.get_difficulty(uid, exam_id, subject_id)
-    questions = store.pick_questions(exam_id, subject_id, difficulty, QUESTIONS_PER_TEST)
+
+    questions = []
+    ai_generated = False
+    # 1) пробуем сгенерировать вопросы ИИ под уровень ученика
+    try:
+        exam_name = catalog.exam_name(exam_id)
+        subject_name = catalog.subject_name(exam_id, subject_id)
+        topics = [t["name"] for t in store.get_topics(exam_id, subject_id)]
+        ai_qs = await ai_client.generate_questions(
+            exam_name, subject_name, difficulty, QUESTIONS_PER_TEST, topics)
+        questions = _normalize_ai_questions(ai_qs, difficulty)
+        if len(questions) >= 3:
+            ai_generated = True
+        else:
+            questions = []
+    except Exception as e:
+        print(f"[ai] генерация вопросов не удалась: {e}")
+
+    # 2) фолбэк на готовые вопросы, если ИИ не сработал
+    if not questions:
+        questions = store.pick_questions(exam_id, subject_id, difficulty, QUESTIONS_PER_TEST)
+
     if len(questions) < 3:
         return web.json_response({"ok": False, "error": "no questions"}, status=400)
 
@@ -227,6 +248,7 @@ async def api_test_start(request: web.Request):
         "total": len(questions),
         "index": 0,
         "difficulty": difficulty,
+        "ai_generated": ai_generated,
         "question": _strip_question(q),
     })
 
@@ -234,6 +256,28 @@ async def api_test_start(request: web.Request):
 def _strip_question(q: dict) -> dict:
     return {"id": q["id"], "text": q["text"], "options": q["options"],
             "difficulty": q.get("difficulty", 1)}
+
+
+def _normalize_ai_questions(ai_qs: list, difficulty: int) -> list[dict]:
+    """Привести вопросы от ИИ к внутреннему формату, отбросив невалидные."""
+    out = []
+    for i, q in enumerate(ai_qs or []):
+        if not isinstance(q, dict):
+            continue
+        options = q.get("options") or []
+        ci = q.get("correct_index")
+        text = str(q.get("text", "")).strip()
+        if len(options) != 4 or not isinstance(ci, int) or not (0 <= ci < 4) or not text:
+            continue
+        out.append({
+            "id": f"ai-{int(time.time())}-{i}",
+            "text": text,
+            "options": [str(o) for o in options],
+            "correct_index": ci,
+            "explanation": str(q.get("explanation", "")),
+            "difficulty": difficulty,
+        })
+    return out
 
 
 async def api_test_answer(request: web.Request):
@@ -320,10 +364,12 @@ async def api_progress(request: web.Request):
     if not uid:
         return web.json_response({"ok": False, "error": "unauthorized"}, status=401)
     user = await db.get_user(uid)
-    exam_id = user.get("selected_exam")
-    subject_id = user.get("selected_subject")
+    exam_id = request.query.get("exam_id") or user.get("selected_exam")
+    subject_id = request.query.get("subject_id") or user.get("selected_subject")
     if not exam_id or not subject_id:
         return web.json_response({"ok": False, "error": "no subject"}, status=400)
+    if exam_id not in catalog.EXAMS or subject_id not in catalog.get_subjects(exam_id):
+        return web.json_response({"ok": False, "error": "bad subject"}, status=400)
 
     sub = await db.get_subscription(uid)
     difficulty = await db.get_difficulty(uid, exam_id, subject_id)
@@ -334,6 +380,9 @@ async def api_progress(request: web.Request):
     acc = round(stats["correct"] / stats["total_answered"] * 100) if stats["total_answered"] else 0
     return web.json_response({
         "ok": True,
+        "exam_id": exam_id,
+        "exam_name": catalog.exam_name(exam_id),
+        "subject_id": subject_id,
         "subject_name": catalog.subject_name(exam_id, subject_id),
         "subscribed": db.is_subscribed(sub),
         "difficulty": difficulty,
