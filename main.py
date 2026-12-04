@@ -93,19 +93,21 @@ async def main():
     else:
         # локальный режим: long polling в фоне
         await bot.delete_webhook(drop_pending_updates=True)
-        if config.WEBAPP_URL:
-            try:
-                await bot.set_chat_menu_button(
-                    menu_button=MenuButtonWebApp(
-                        text="📚 Подготовка",
-                        web_app=WebAppInfo(url=config.WEBAPP_URL),
-                    )
-                )
-                log.info("Кнопка меню настроена: %s", config.WEBAPP_URL)
-            except Exception as e:
-                log.warning("Не удалось настроить кнопку меню: %s", e)
         asyncio.create_task(dp.start_polling(bot))
         log.info("Polling запущен (локальный режим).")
+
+    # кнопка-меню «Открыть приложение» (в обоих режимах)
+    if config.WEBAPP_URL:
+        try:
+            await bot.set_chat_menu_button(
+                menu_button=MenuButtonWebApp(
+                    text="📚 Подготовка",
+                    web_app=WebAppInfo(url=config.WEBAPP_URL),
+                )
+            )
+            log.info("Кнопка меню настроена: %s", config.WEBAPP_URL)
+        except Exception as e:
+            log.warning("Не удалось настроить кнопку меню: %s", e)
 
     # запуск aiohttp-сервера (в обоих режимах)
     runner = web.AppRunner(app)
