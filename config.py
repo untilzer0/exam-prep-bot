@@ -53,6 +53,12 @@ DATA_DIR = os.path.join(BASE_DIR, "data")
 CONTENT_DIR = os.path.join(BASE_DIR, "content")
 DB_PATH = os.path.join(DATA_DIR, "bot.db")
 
+# --- Turso (постоянное облачное хранилище SQLite) ---
+# Если заданы URL и токен — бот использует облачную БД Turso (прогресс сохраняется навсегда).
+# Иначе — локальный SQLite-файл.
+TURSO_DB_URL = os.getenv("TURSO_DB_URL", "").strip()
+TURSO_AUTH_TOKEN = os.getenv("TURSO_AUTH_TOKEN", "").strip()
+
 # --- Уровни сложности ---
 MIN_DIFFICULTY = 1
 MAX_DIFFICULTY = 5
