@@ -21,3 +21,8 @@ def adjust_difficulty(current: int, correct: int, total: int) -> int:
 
 def difficulty_label(d: int) -> str:
     return "⭐" * max(1, min(config.MAX_DIFFICULTY, d))
+
+
+def level_from_xp(xp: int) -> int:
+    """Уровень ученика по накопленному опыту."""
+    return max(1, xp // 100 + 1)

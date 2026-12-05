@@ -291,6 +291,21 @@ header {
   transition: width .5s var(--ease);
 }
 
+/* ---------- hero (онбординг) ---------- */
+.hero { text-align: center; padding: 26px 18px; }
+.hero-emoji { font-size: 48px; animation: pulse 2.4s ease infinite; }
+.hero-title { font-size: 22px; font-weight: 800; margin: 8px 0 4px; letter-spacing: -.3px; }
+.hero-sub { color: var(--muted); font-size: 14px; margin-bottom: 14px; }
+.hero-features { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.hf { background: var(--accent-soft); color: var(--accent); border-radius: 999px;
+  padding: 6px 12px; font-size: 12px; font-weight: 600; }
+
+/* ---------- мини-статистика (уровень / xp / серия) ---------- */
+.stat-strip { display: flex; gap: 8px; }
+.ss-item { flex: 1; text-align: center; background: var(--bg); border-radius: 14px; padding: 12px 6px; }
+.ss-val { font-size: 17px; font-weight: 800; }
+.ss-label { font-size: 11px; color: var(--muted); margin-top: 2px; }
+
 /* ---------- меню «Ещё» ---------- */
 .menu-list { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
 .menu-item {

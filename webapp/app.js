@@ -153,7 +153,7 @@ views.boot = {
 
 views.examSelect = {
   render() {
-    setHeader("Выбор экзамена");
+    setHeader("Подготовка");
     const exams = state.init.exams;
     const tiles = Object.entries(exams).map(([id, e]) => `
       <button class="tile" onclick="pickExam('${id}')">
@@ -161,8 +161,18 @@ views.examSelect = {
         <span><b>${e.name}</b></span>
         <span class="sub">${e.desc}</span>
       </button>`).join("");
-    content.innerHTML = `<h2 style="margin-bottom:8px">С чего начнём? 🎯</h2>
-      <p style="color:var(--muted);margin-bottom:16px">Выбери экзамен, к которому готовишься.</p>
+    content.innerHTML = `
+      <div class="card hero">
+        <div class="hero-emoji">🎓</div>
+        <h1 class="hero-title">Подготовка к экзаменам</h1>
+        <p class="hero-sub">Уроки, умные тесты с ИИ и помощник-репетитор — всё в одном.</p>
+        <div class="hero-features">
+          <span class="hf">📚 Уроки</span>
+          <span class="hf">🧠 Адаптивные тесты</span>
+          <span class="hf">🤖 ИИ-помощник</span>
+        </div>
+      </div>
+      <div class="section-title">Выбери экзамен</div>
       <div class="grid">${tiles}</div>`;
   },
 };
@@ -243,6 +253,13 @@ views.home = {
           ${statusPill(i.subscribed)}
         </div>
         <p style="margin-top:8px">Предмет: <b style="color:var(--text)">${subj}</b></p>
+      </div>
+      <div class="card">
+        <div class="stat-strip">
+          <div class="ss-item"><div class="ss-val">${i.level}</div><div class="ss-label">Уровень</div></div>
+          <div class="ss-item"><div class="ss-val">${i.xp}</div><div class="ss-label">Опыт (XP)</div></div>
+          <div class="ss-item"><div class="ss-val">🔥 ${i.streak}</div><div class="ss-label">Серия дней</div></div>
+        </div>
       </div>
       <div class="section-title">Начать</div>
       <div class="grid">
@@ -390,17 +407,39 @@ async function showResult() {
   setHeader("Результат", "home");
   content.innerHTML = `
     <div class="card" style="text-align:center">
-      <div style="font-size:40px">${verdict}</div>
-      <div style="font-size:28px;font-weight:800;margin:10px 0">${s.correct}/${s.total}</div>
+      <div style="font-size:42px">${verdict}</div>
+      <div style="font-size:30px;font-weight:800;margin:8px 0">${s.correct}/${s.total}</div>
       <p>Верно ${s.pct}%</p>
       ${diffNote ? `<p style="margin-top:8px">${diffNote}</p>` : ""}
+      <div class="stat-strip" style="margin-top:16px">
+        <div class="ss-item"><div class="ss-val">+${s.xp_gained}</div><div class="ss-label">Опыт</div></div>
+        <div class="ss-item"><div class="ss-val">${s.level}</div><div class="ss-label">Уровень</div></div>
+        <div class="ss-item"><div class="ss-val">🔥 ${s.streak}</div><div class="ss-label">Серия</div></div>
+      </div>
     </div>
     <button class="btn" onclick="startTest()">📝 Ещё тест</button>
+    <button class="btn ghost" onclick="askAIAboutMistakes()">🤖 Разобрать ошибки с ИИ</button>
     <button class="btn ghost" onclick="go('home')">🏠 В меню</button>`;
   state.test = null;
 }
 
+function askAIAboutMistakes() {
+  highlightNav("ai");
+  sendAI("Я только что прошёл тест. Разбери, где я мог ошибиться, и дай советы, что подтянуть.");
+}
+
 // ---------- ЭКРАН: ИИ-помощник ----------
+
+const AI_QUICK = [
+  "📖 Объясни простыми словами тему текущего предмета",
+  "📅 Составь план подготовки на неделю",
+  "🧠 Как лучше запоминать формулы и правила?",
+  "💪 Подбодри меня и мотивируй",
+];
+
+function aiQuick(i) {
+  sendAI(AI_QUICK[i]);
+}
 
 views.ai = {
   render() {
@@ -408,8 +447,12 @@ views.ai = {
     const msgs = state.aiMessages.length
       ? state.aiMessages.map((m) => `<div class="msg ${m.role}">${esc(m.text)}</div>`).join("")
       : '<div class="msg bot">Привет! Я ИИ-помощник. Спроси меня о любой теме — объясню понятно. 🤖</div>';
+    const quickChips = state.aiMessages.length === 0
+      ? `<div class="chip-scroll">${AI_QUICK.map((q, i) => `<button class="chip" onclick="aiQuick(${i})">${esc(q)}</button>`).join("")}</div>`
+      : "";
     content.innerHTML = `
       <div class="chat" id="chat">${msgs}</div>
+      ${quickChips}
       <div class="chat-input">
         <input id="aiInput" placeholder="Задай вопрос…" />
         <button class="btn" onclick="sendAI()">➤</button>
@@ -420,11 +463,11 @@ views.ai = {
   },
 };
 
-async function sendAI() {
+async function sendAI(textOverride) {
   const inp = $("#aiInput");
-  const text = inp.value.trim();
+  const text = (textOverride != null ? textOverride : (inp ? inp.value : "")).trim();
   if (!text) return;
-  inp.value = "";
+  if (inp) inp.value = "";
   state.aiMessages.push({ role: "user", text });
   views.ai.render();
   $("#chat").scrollIntoView({ behavior: "smooth", block: "end" });
@@ -654,6 +697,8 @@ window.go = go;
 window.navTo = navTo;
 window.selectProgressExam = selectProgressExam;
 window.selectProgressSubject = selectProgressSubject;
+window.aiQuick = aiQuick;
+window.askAIAboutMistakes = askAIAboutMistakes;
 window.views = views;
 
 boot();

@@ -1,4 +1,5 @@
 """Асинхронный слой базы данных SQLite."""
+import datetime
 import time
 import aiosqlite
 import config
@@ -65,11 +66,22 @@ CREATE TABLE IF NOT EXISTS payments (
     tg_charge_id TEXT,
     paid_at INTEGER
 );
+
+CREATE TABLE IF NOT EXISTS user_meta (
+    user_id INTEGER PRIMARY KEY,
+    xp INTEGER DEFAULT 0,
+    streak INTEGER DEFAULT 0,
+    last_active_day TEXT
+);
 """
 
 
 def _today() -> str:
     return time.strftime("%Y-%m-%d", time.localtime())
+
+
+def _day_offset(days: int) -> str:
+    return (datetime.date.today() - datetime.timedelta(days=days)).strftime("%Y-%m-%d")
 
 
 class Database:
@@ -259,6 +271,39 @@ class Database:
             (user_id, plan_id, stars, charge_id, int(time.time())),
         )
         await self._conn.commit()
+
+    # ---------- meta (xp / streak) ----------
+    async def get_meta(self, user_id: int):
+        cur = await self._conn.execute("SELECT * FROM user_meta WHERE user_id=?", (user_id,))
+        row = await cur.fetchone()
+        return dict(row) if row else {"xp": 0, "streak": 0, "last_active_day": None}
+
+    async def add_xp(self, user_id: int, amount: int):
+        today = _today()
+        yesterday = _day_offset(1)
+        cur = await self._conn.execute("SELECT * FROM user_meta WHERE user_id=?", (user_id,))
+        row = await cur.fetchone()
+        if row:
+            xp = row["xp"] + amount
+            streak = row["streak"]
+            last = row["last_active_day"]
+            if last == today:
+                pass
+            elif last == yesterday:
+                streak += 1
+            else:
+                streak = 1
+            await self._conn.execute(
+                "UPDATE user_meta SET xp=?, streak=?, last_active_day=? WHERE user_id=?",
+                (xp, streak, today, user_id))
+        else:
+            xp = amount
+            streak = 1
+            await self._conn.execute(
+                "INSERT INTO user_meta (user_id, xp, streak, last_active_day) VALUES (?, ?, ?, ?)",
+                (user_id, xp, streak, today))
+        await self._conn.commit()
+        return {"xp": xp, "streak": streak}
 
     async def count_users(self) -> int:
         cur = await self._conn.execute("SELECT COUNT(*) AS c FROM users")

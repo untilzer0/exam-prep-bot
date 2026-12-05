@@ -12,7 +12,7 @@ from aiohttp import web
 import config
 from content import catalog
 from content.loader import store
-from services.adaptive import adjust_difficulty, difficulty_label
+from services.adaptive import adjust_difficulty, difficulty_label, level_from_xp
 from services.ai_client import ai_client
 from services.telegram_auth import user_id_from
 from database.db import Database
@@ -92,6 +92,7 @@ async def api_init(request: web.Request):
     if exam_id and subject_id:
         difficulty = await db.get_difficulty(uid, exam_id, subject_id)
 
+    meta = await db.get_meta(uid)
     return web.json_response({
         "ok": True,
         "user": {"id": uid, "first_name": user.get("first_name")},
@@ -100,6 +101,9 @@ async def api_init(request: web.Request):
         "subscribed": subscribed,
         "sub_expires": sub.get("expires_at") if sub else None,
         "difficulty": difficulty,
+        "xp": meta.get("xp", 0),
+        "level": level_from_xp(meta.get("xp", 0)),
+        "streak": meta.get("streak", 0),
         **_usage_payload(usage, subscribed),
         "exams": catalog.EXAMS,
         "plans": config.SUBSCRIPTION_PLANS,
@@ -181,6 +185,7 @@ async def api_lesson(request: web.Request):
 
     await db.increment_usage(uid, "lessons")
     await db.mark_lesson_done(uid, exam_id, subject_id, lesson_id)
+    await db.add_xp(uid, 10)
     return web.json_response({
         "ok": True,
         "lesson": {
@@ -318,10 +323,13 @@ async def api_test_answer(request: web.Request):
         new_diff = adjust_difficulty(old_diff, correct, total)
         await db.set_difficulty(uid, session["exam_id"], session["subject_id"], new_diff)
         await db.record_test_result(uid, session["exam_id"], session["subject_id"], correct, total)
+        meta = await db.add_xp(uid, correct * 5)
         result["score"] = {
             "correct": correct, "total": total,
             "pct": round(correct / total * 100),
             "old_difficulty": old_diff, "new_difficulty": new_diff,
+            "xp_gained": correct * 5,
+            "xp": meta["xp"], "level": level_from_xp(meta["xp"]), "streak": meta["streak"],
         }
         test_sessions.pop(uid, None)
     else:
@@ -378,6 +386,7 @@ async def api_progress(request: web.Request):
     usage = await db.usage_today(uid)
 
     acc = round(stats["correct"] / stats["total_answered"] * 100) if stats["total_answered"] else 0
+    meta = await db.get_meta(uid)
     return web.json_response({
         "ok": True,
         "exam_id": exam_id,
@@ -391,6 +400,9 @@ async def api_progress(request: web.Request):
         "accuracy": acc,
         "correct": stats["correct"],
         "total_answered": stats["total_answered"],
+        "xp": meta.get("xp", 0),
+        "level": level_from_xp(meta.get("xp", 0)),
+        "streak": meta.get("streak", 0),
         "usage": usage,
     })
 
